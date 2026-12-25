@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Wilber family tree</title>
+<meta name="claude:search" content="An interactive family tree of the Wilber, Duncan, Reynolds and Simpson families of southern Indiana and Kentucky, across nine generations. Tap a slice of the fan chart to read about an ancestor, see how sure the link is and open the sources. Also has a timeline, places, open questions and a searchable list. Amber and limestone colours. Also called a pedigree, ancestry or genealogy chart.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f1f2f0,#0b1f23);--ink:light-dark(#12292d,#e8eeec);--soft:light-dark(#4b6165,#a9bcbd);--line:light-dark(#c6cecc,#2c484d);--card:light-dark(#fff,#12333a);--deep:light-dark(#0d4a52,#082c32);--link:light-dark(#0b5f6b,#8fd6dc)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,52px)}h2{font-size:clamp(28px,3.6vw,38px)}h3{font-size:22px}
+p{margin:0;max-width:68ch}a{color:var(--link)}
+.band{padding:clamp(28px,4vw,56px) max(4vw,16px)}.in{max-width:1240px;margin:auto}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid #ff8a6b;outline-offset:2px}
+html{scroll-padding-top:16px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.top{background:var(--deep);color:#f4f7f5;padding-bottom:0}
+.top p{margin-top:10px;color:#cfe0df}
+.nav{display:flex;gap:18px;overflow-x:auto;margin-top:14px}.nav a{flex:none;color:#fff;padding:10px 0;min-height:44px}
+#fan{display:block;width:100%;margin-top:8px}
+#fan path{cursor:pointer;stroke:var(--deep);stroke-width:1.5}
+#fan text{pointer-events:none;font:600 13px "Source Sans 3",system-ui,sans-serif;fill:#0c2c31}
+#fan .on{stroke:#ff6b4a;stroke-width:4}
+.key{display:flex;flex-wrap:wrap;gap:6px 20px;padding:12px 0 22px;font-size:15px;color:#dbe8e7}
+.key i{display:inline-block;width:14px;height:14px;margin-right:7px;vertical-align:-2px;border-radius:2px}
+.stage{position:relative}
+#card{background:var(--card);border-top:4px solid #ff6b4a;padding:clamp(18px,3vw,32px) max(4vw,16px)}
+#card .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:12px 48px}
+#card h2 small{display:block;font:600 16px "Source Sans 3",sans-serif;color:var(--soft);margin-bottom:6px}
+dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;margin:14px 0 0}dt{color:var(--soft)}dd{margin:0}
+.step{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.step button{min-height:44px;padding:8px 14px;border:1px solid var(--line);border-radius:4px;background:none;cursor:pointer;text-align:left}
+.step button:hover{border-color:var(--link)}
+.proof{margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}.proof b{display:block}
+.src a{display:inline-block;margin:6px 16px 0 0}
+@media(max-width:700px){#card .in{grid-template-columns:minmax(0,1fr)}#card.dock{position:sticky;bottom:0;max-height:27vh;overflow:auto;box-shadow:0 -8px 24px #0005}}
+</style>
+<div class="stage" id="tree">
+<header class="band top"><div class="in">
+<h1>The Wilber family tree</h1>
+<div id="sum"></div>
+<nav class="nav" aria-label="Sections"><a href="#lives">Lifespans</a><a href="#timeline">Timeline</a><a href="#places">Places</a><a href="#norfolk">Broken graft</a><a href="#peyton">Peyton claim</a><a href="#famous">Anyone famous?</a><a href="#depth">How deep</a><a href="#pull">What to pull</a><a href="#open">Open questions</a><a href="#everyone">Everyone</a></nav>
+
+<style>
+#sum .hed{margin:14px 0 0;font-size:20px;color:#fff;font-weight:400}
+.ebar{display:flex;height:12px;border-radius:7px;overflow:hidden;margin-top:16px;max-width:560px;background:#ffffff1a}
+.ebar i{display:block;height:100%}
+.ebar .e1{background:#6fc7cf}.ebar .e2{background:#e4c98f}.ebar .e3{background:#e8886a}
+.ekey{list-style:none;margin:14px 0 0;padding:0;max-width:600px}
+.ekey li{display:flex;gap:10px;align-items:baseline;padding:4px 0;font-size:15px;color:#cfe0df;line-height:1.5}
+.ekey b{color:#fff;font-size:16px;min-width:2.2em;display:inline-block;font-variant-numeric:tabular-nums}
+.ekey span{width:10px;height:10px;border-radius:3px;flex:0 0 auto;position:relative;top:4px}
+.ekey .s1{background:#6fc7cf}.ekey .s2{background:#e4c98f}.ekey .s3{background:#e8886a}
+.nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;margin-top:26px;padding-bottom:2px}
+.nav::-webkit-scrollbar{display:none}
+.nav a{flex:0 0 auto;padding:8px 12px;border-radius:999px;white-space:nowrap;text-decoration:none;color:#cfe0df;font-size:15px;font-weight:600}
+.nav a:hover{background:#ffffff1f;color:#fff}
+.nav a[aria-current="true"]{background:#f4f7f5;color:#0d4a52}
+#tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+#tools2{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+#tools2 button{font:600 13px/1 inherit;padding:8px 12px;border:1px solid #ffffff33;background:none;color:#cfe0df;border-radius:999px;cursor:pointer;min-height:34px}
+#tools2 button:hover:not(:disabled){color:#fff;border-color:#ffffff80}
+#tools button{font:600 14px/1 inherit;padding:10px 14px;border:1px solid #ffffff4d;background:#ffffff1a;color:#f4f7f5;border-radius:999px;cursor:pointer;min-height:38px}
+#tools button:hover:not(:disabled){background:#f4f7f5;color:#0d4a52;border-color:#f4f7f5}
+#tools button:disabled{opacity:.38;cursor:default}
+#tools button:focus-visible{outline:2px solid #2b8791;outline-offset:2px}
+#path{margin:16px 0 0;font-size:15px;line-height:1.9;color:#cfe0df}
+#path b{color:#fff}
+#path button{font:inherit;background:none;border:0;padding:0 1px;color:#9ad9df;cursor:pointer;text-decoration:underline;text-underline-offset:2px}
+#path button:hover{color:#fff}
+#path .sep{opacity:.5;padding:0 5px}
+#hint{margin-top:10px;font-size:14px;color:#9fb6b7}
+@media(max-width:560px){#hint{display:none}}
+</style>
+<div id="tools"><button id="bMe">Back to you</button><button id="bDeep">Deepest ancestor</button><button id="bRand">Show me someone</button></div>
+<div id="tools2"><button id="bLink">Copy link to this person</button><button id="bGed">Download GEDCOM</button></div>
+<p id="path"></p>
+<p id="hint">Arrow keys also work: up to a parent, down toward you, left and right between a father and mother.</p>
+<svg id="fan" role="group" aria-label="Fan chart of ancestors. The same people are in the list under Everyone."></svg>
+<div class="key"><span><i style="background:#7ec4cc"></i>Wilber</span><span><i style="background:#e9a857"></i>Duncan</span><span><i style="background:#cfc8b6"></i>Reynolds</span><span><i style="background:#a8c6a1"></i>Simpson</span><span><i style="background:#ffffff70"></i>Paler: not yet checked against a record</span><span><i style="border:2px dashed #ff8a6b"></i>Gap or unproven lead</span></div>
+<span id="end"></span></div></header>
+<section id="card" class="dock" aria-live="polite"></section>
+</div>
+
+<style>
+#tl{list-style:none;margin:28px 0 0;padding:0;columns:2;column-gap:56px}
+#tl li{display:grid;grid-template-columns:84px minmax(0,1fr);gap:16px;break-inside:avoid;padding:14px 0;border-top:1px solid var(--line)}
+#tl b{font:400 27px/1.1 Marcellus,serif;color:var(--link)}#tl button,#list button,#gaps button{background:none;border:0;padding:0;text-align:left;cursor:pointer;color:var(--link);text-decoration:underline;font-weight:600}
+@media(max-width:760px){#tl{columns:1}}
+</style>
+
+<style>
+.fold>summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:1fr 28px;align-items:start;gap:16px;padding:4px 0}
+.fold>summary::-webkit-details-marker{display:none}
+.fold>summary:focus-visible{outline:2px solid #2b8791;outline-offset:6px;border-radius:3px}
+.fold>summary h2{margin:0;transition:color .15s}
+.fold>summary:hover h2{color:#2b8791}
+.teaser{grid-column:1;margin:8px 0 0;color:var(--soft);font-size:17px;max-width:60ch}
+.chev{grid-column:2;grid-row:1/3;align-self:center;width:28px;height:28px;border-radius:50%;border:1px solid var(--line);position:relative;transition:transform .2s,border-color .15s}
+.chev::before,.chev::after{content:"";position:absolute;background:currentColor;left:50%;top:50%}
+.chev::before{width:11px;height:1.5px;transform:translate(-50%,-50%)}
+.chev::after{width:1.5px;height:11px;transform:translate(-50%,-50%);transition:opacity .2s}
+.fold[open]>summary .chev::after{opacity:0}
+.fold>summary:hover .chev{border-color:#2b8791;color:#2b8791}
+.foldbody{padding-top:4px}
+.fold[open]>summary .teaser{display:none}
+@media(prefers-reduced-motion:reduce){.chev,.chev::after{transition:none}}
+</style>
+
+<style>
+#lives{background:var(--card)}
+#lives .lede{max-width:66ch;font-size:19px}
+#lives .wrap{margin-top:30px;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch}
+#lives .swipe{display:none;margin:10px 0 0;color:var(--soft);font-size:14px}
+@media(max-width:820px){#lives svg{min-width:720px}#lives .swipe{display:block}}
+#lives svg{display:block;width:100%;height:auto}
+#lives .rule{stroke:var(--line);stroke-width:1}
+#lives .yr{fill:var(--soft);font-size:11.5px}
+#lives .war{fill:#b93316;opacity:.1}
+#lives .warlab{fill:#b93316;opacity:.75;font-size:11.5px}
+#lives rect.life{cursor:pointer}
+#lives rect.life:hover{stroke:var(--ink);stroke-width:1.5}
+#lives text.nm{fill:var(--ink);font-size:10.5px;pointer-events:none}
+#lives text.nm.out{fill:var(--soft)}
+#plkey{list-style:none;display:flex;flex-wrap:wrap;gap:8px 22px;margin:26px 0 0;padding:0}
+#plkey li{display:flex;align-items:center;gap:8px;font-size:15px;color:var(--soft)}
+#plkey span{width:16px;height:9px;border-radius:2px}
+#lives .lkey{list-style:none;display:flex;flex-wrap:wrap;gap:8px 22px;margin:20px 0 0;padding:0}
+#lives .lkey li{display:flex;align-items:center;gap:8px;font-size:15px;color:var(--soft)}
+#lives .lkey span{width:16px;height:9px;border-radius:2px}
+#lives .note{margin-top:14px;color:var(--soft);font-size:15px;max-width:66ch}
+</style>
+<section class="band" id="lives"><div class="in">
+<h2>Every life on one scale</h2>
+<p class="lede">Eighty-eight ancestors with dates, each a bar from birth to death, ordered by when they were born. The shape of the family is easier to read here than on the fan: two Virginia lives out on their own, both of them the unproven Peytons, then a steady thickening as the family settles into southern Indiana and stays there.</p>
+<p class="swipe">Drag the chart sideways to read it.</p>
+<div class="wrap"><svg id="lsvg" role="img" aria-label="Lifespans of 99 ancestors from 1720 to 2019"></svg></div>
+<ul class="lkey"><li><span style="background:#4e99a2"></span>Wilber</li><li><span style="background:#c0762a"></span>Duncan</li><li><span style="background:#9c9484"></span>Reynolds</li><li><span style="background:#5f8a59"></span>Simpson</li></ul>
+<p class="note">Paler bars are the ones your aunt&rsquo;s tree supplies and no record has confirmed. Outlined bars are the Peytons, real people whose link to you is still unproven. Click any bar to open that person.</p>
+</div></section>
+<section class="band" id="timeline"><div class="in"><h2>Two hundred years in one place</h2><p style="margin-top:12px">This side of the family was already in the limestone counties of southern Indiana by then.</p><ol id="tl"></ol></div></section>
+
+<style>
+#places{background:var(--card)}
+#pl{margin-top:24px;display:grid;gap:12px}
+#pl div{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr);gap:16px;align-items:center}
+#pl span{display:flex;align-items:center;gap:10px;font-weight:700}#pl i{height:26px;background:#2b8791;border-radius:0 3px 3px 0}
+@media(max-width:560px){#pl div{grid-template-columns:minmax(0,1fr);gap:3px}}
+</style>
+<section class="band" id="places"><div class="in"><h2>Where they were born and died</h2><p style="margin-top:12px">Births and deaths with a known place, counted together. Most people here have only one of the two on record.</p><div id="pl"></div><ul id="plkey"></ul></div></section>
+
+<style>
+#open{background:var(--deep);color:#f4f7f5}#open h2+p{margin-top:12px;color:#cfe0df}
+#gaps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 48px;margin-top:28px}
+#gaps article{border-top:2px solid #ff8a6b;padding-top:12px}#gaps p{margin-top:8px;color:#dbe8e7}#gaps button{color:#ffb09b;margin-top:8px;min-height:44px}
+#gaps article.done{border-top-color:#7ec4cc}#gaps article.done button{color:#9fe0e6}
+@media(max-width:760px){#gaps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<style>
+#norfolk{background:var(--bg);border-top:1px solid var(--line)}
+#norfolk .lede{font-size:clamp(19px,2.1vw,23px);line-height:1.4;margin-top:14px;max-width:46ch;color:var(--ink)}
+.chain{list-style:none;margin:30px 0 0;padding:0;max-width:760px}
+.chain li{display:grid;grid-template-columns:14px minmax(0,1fr);gap:16px;align-items:start;padding:7px 0}
+.chain i{display:block;width:14px;height:14px;border-radius:50%;margin-top:6px;background:#7ec4cc}
+.chain li.brk i{background:#b93316;box-shadow:0 0 0 5px light-dark(#b9331622,#ff8a6b33)}
+.chain li.myth i{background:none;border:2px dashed var(--soft);height:12px;width:12px}
+.chain b{font-weight:700}.chain span{color:var(--soft)}
+.chain li.brk div{border-left:3px solid #b93316;margin-left:-16px;padding-left:13px}
+.brkbox{background:var(--card);border-left:4px solid #b93316;padding:18px 20px;margin:26px 0 0;max-width:760px}
+.brkbox h3{color:#b93316}.brkbox p{margin-top:8px}
+#norfolk ol.why{margin:26px 0 0;padding-left:22px;max-width:760px}#norfolk ol.why li{padding:7px 0}
+</style>
+<section class="band" id="norfolk"><div class="in">
+<details class="fold"><summary><h2>A broken graft</h2><p class="teaser">A Howard daughter who never existed, attached to this family on a name alone.</p><span class="chev" aria-hidden="true"></span></summary><div class="foldbody">
+<p class="lede" style="margin-bottom:26px">One place in your aunt&rsquo;s tree attaches this family to a deeper line that is not theirs. It fails the way these claims usually fail: a real, documented family hooked on at a point where only a name matched.</p>
+
+<p class="lede">Your aunt&rsquo;s tree runs from a Tennessee farming family back to John Howard, who died fighting for Richard III at Bosworth. I checked it. The chain breaks in one specific place.</p>
+<ul class="chain">
+<li><i></i><div><b>Martha Jane Christenberry</b>, 1840 to 1920, Indiana <span>documented</span></div></li>
+<li><i></i><div><b>Joshua Christenberry and Delilah Henson</b>, Roane County, Tennessee <span>in several compiled trees</span></div></li>
+<li class="myth"><i></i><div>five Henson generations back to <b>James Tobias Henson</b>, said to be born 1593 <span>unverified</span></div></li>
+<li class="brk"><i></i><div><b>Lady Margaret Howard, said to be 1554 to 1598, said to have married Richard Allen Hynson of Fordham</b> <span>this is where it fails</span></div></li>
+<li><i></i><div><b>William Howard, 1st Baron Howard of Effingham</b>, 1510 to 1573, and Margaret Gamage <span>real people</span></div></li>
+<li><i></i><div><b>Thomas Howard, 2nd Duke of Norfolk</b>, who won Flodden, and Agnes Tilney <span>real people</span></div></li>
+<li><i></i><div><b>John Howard, 1st Duke of Norfolk</b>, killed at Bosworth in 1485, and Catherine de Moleyns <span>real people</span></div></li>
+</ul>
+<div class="brkbox"><h3>What the record says</h3>
+<p>William Howard had nine children by Margaret Gamage. The cited text of his Wikipedia article counts them as four sons and five daughters and then names all nine: Charles, William, Edward, Henry, Douglas, Mary, Frances, Martha and Katherine. There is no Margaret among them. The only place she appears is an uncited line in the summary box at the side of that article, written in a style unlike every other entry there, reading &ldquo;Margaret Howard-married Richard Allen Hinson&rdquo;. That is what it looks like when someone edits an encyclopedia to support a family tree.</p></div>
+<ol class="why">
+<li>The title does not work. Your aunt&rsquo;s tree calls her Lady Margaret Howard Countess. A baron&rsquo;s daughter was styled The Honourable, and she could only be a countess by marrying an earl. A Mr. Hynson of Cambridgeshire would not make her one.</li>
+<li>The Henson profiles behind the link are incoherent. The same Robert Tobias Henson appears on FamilySearch with children born in Maryland, in Yorkshire, in Nottinghamshire and in Virginia, and with one son born when the father was fifteen. That is several different men merged into one.</li>
+<li>The documented Hynson who actually reached Maryland was Thomas Hynson, about 1620 to 1667, later of Kent and Talbot counties. The researchers who studied him say only that he was probably from the Hinson family of Fordham in Cambridgeshire. None of them gives him a Howard mother.</li>
+<li>The lifespans strain. Ann Quisenberry is given as 1595 to 1693, which is 98 years, and her supposed father is called Lord John Quisenberry, which is not a title an untitled Englishman could hold.</li>
+</ol>
+<p style="margin-top:26px;max-width:760px">None of this means the medieval people are invented. John Howard, Catherine de Moleyns, Thomas Howard and Agnes Tilney were real, and their lives are well recorded. The problem is the single joint that attaches your family to them. Until a record shows a Howard daughter marrying a Hynson, that section of the tree belongs to English history rather than to yours.</p>
+<p style="margin-top:16px;max-width:760px">The honest version is still a good story. Your mother&rsquo;s people were farmers, quarrymen and mill hands in Tennessee and southern Indiana, and that line is traceable on paper for about two hundred years.</p>
+</div></details></div></section>
+
+<section class="band" id="open"><div class="in"><h2>What to check next</h2><p>Where the records and your aunt’s tree disagree, and what is still missing.</p><div id="gaps"></div></div></section>
+
+<style>
+#peyton{background:var(--bg)}
+#peyton .lede{max-width:760px;font-size:19px}
+#peyton .chain2{list-style:none;padding:0;margin:28px 0 0;max-width:820px}
+#peyton .chain2 li{position:relative;padding:11px 0 11px 30px;border-left:3px solid #2b8791;margin-left:7px}
+#peyton .chain2 li.weak{border-left-color:#b93316}
+#peyton .chain2 li::before{content:"";position:absolute;left:-8px;top:18px;width:13px;height:13px;border-radius:50%;background:#2b8791}
+#peyton .chain2 li.weak::before{background:#b93316}
+#peyton .chain2 b{display:block}
+#peyton .chain2 span{color:var(--soft);font-size:15px}
+#peyton .verdict{margin-top:30px;max-width:760px;border-left:4px solid #b93316;background:var(--card);padding:18px 20px}
+#peyton .verdict h3{color:#b93316}#peyton .verdict p{margin-top:9px}
+</style>
+<section class="band" id="peyton"><div class="in">
+<details class="fold"><summary><h2>The Peyton claim</h2><p class="teaser">A real Revolutionary patriot, and the single document standing between him and you.</p><span class="chev" aria-hidden="true"></span></summary><div class="foldbody">
+<p class="lede">You thought you descended from Philip Peyton, a Revolutionary patriot of Amherst County, Virginia. Unlike the other two claims in this tree, this one does not collapse. The man is real, the top of the chain holds up, and the whole thing rests on a single document nobody has pulled.</p>
+
+<ul class="chain2">
+<li><b>Philip Peyton, about 1720 to 1787</b><span>Born in Amherst County, Virginia, son of Valentine Peyton and Sarah Randolph. Recognised by the Daughters of the American Revolution as Patriot Ancestor A089993. Married Winifred Bussell on 15 September 1748 in Stafford County.</span></li>
+<li><b>Doshua Peyton, 1762 to about 1830</b><span>Given as his daughter, with her mother named as Winifred Bussell. That is Philip Peyton&rsquo;s own documented wife, which is what makes the link worth taking seriously rather than a bare surname match.</span></li>
+<li><b>Jesse John Wright, 1764 to 1830</b><span>Married Doshua on 7 April 1786.</span></li>
+<li><b>Moses Wright, 1788 to 1871</b><span>Their son, living at Monticello in Wayne County, Kentucky. Worth noting: Wayne County is already in your tree. Benjamin Roberts married Mary Catherine Flinn there in 1857, and their daughter Sarah Elizabeth married Isaac Duncan.</span></li>
+<li class="weak"><b>Frances Antonette Wright, 1841 to 1870</b><span>Said to be his daughter and to have married Oliver Perry Duncan. No record supports either statement. This comes from your aunt&rsquo;s tree alone.</span></li>
+<li class="weak"><b>Isaac Emerson Duncan, 1864 to 1927</b><span>Here is the break. His parents are unverified. A search for Oliver Perry Duncan in Indiana finds nothing, and the only man of that name with matching dates died in 1895 in Hall County, Nebraska. The Duncans were not in Greene County in 1870, though Isaac was there by 1900.</span></li>
+<li><b>Mary Frances Duncan, then Charles Wilber, then your mother, then you</b><span>Documented from here down.</span></li>
+</ul>
+
+
+<h3 style="margin-top:46px">What sits above the patriot</h3>
+<p style="margin-top:12px;max-width:760px">Compiled Peyton genealogies carry the line four further generations, from Amherst County back to a Gloucestershire parish. None of it is proven, and all of it is downstream of the Duncan problem, but this is the recorded shape:</p>
+<ul class="chain2" style="margin-top:18px">
+<li><b>Valentine Peyton, about 1680 to about 1749</b><span>The patriot&rsquo;s father. Of Westmoreland and Stafford counties, Virginia. Married a Sarah about 1716.</span></li>
+<li><b>Philip Peyton Jr., 1644 to 1728, and Mary Rush, about 1659 to 1705</b><span>He is placed at Bisley in Gloucestershire; she in Northumberland County, Virginia, daughter of William Rush II of Westmoreland and Ann Gray of St. Mary&rsquo;s, Maryland.</span></li>
+<li><b>Phillip Peyton, 1613 to 1669</b><span>Bisley Parish, Gloucestershire.</span></li>
+<li><b>Thomas Peyton, about 1585 to about 1648, and Ann Gree</b><span>The end of the recorded line, roughly eleven generations above you.</span></li>
+</ul>
+<div class="verdict" style="border-left-color:#b93316">
+<h3>Two warnings on the way up</h3>
+<p><b>Sarah is probably not a Randolph.</b> Compiled trees give the patriot&rsquo;s mother as Sarah Randolph, which would tie you to the First Families of Virginia, the line that produced Thomas Jefferson&rsquo;s mother. It does not hold. Her parents are blank everywhere, the Colonial Settlers of Maryland and Virginia&rsquo;s Northern Neck database records her as Sarah MNU, meaning maiden name unknown, and the Peyton Society of Virginia&rsquo;s own genealogist has examined the Society&rsquo;s claim that she was a Randolph. A surname with no parents attached to it, sitting one step from a famous family, is the same shape as the Howard problem further up this page.</p>
+<p><b>The English origin is contested.</b> This line puts the Peytons at Bisley in Gloucestershire. The documented Peytons of northern Virginia descend from Henry Peyton of Lincoln&rsquo;s Inn, and the well-known English Peyton baronets are of Isleham in Cambridgeshire. Bisley is a thinner and competing tradition, so the four generations above Valentine should be treated as a lead rather than a lineage.</p>
+</div>
+<div class="verdict">
+<h3>The verdict, and the one document that settles it</h3>
+<p>Everything above Moses Wright is solid enough to build on. Everything below him, for two generations, rests on nothing but your aunt&rsquo;s tree. The claim is not false. It is unproven at exactly one joint.</p>
+<p>That joint is Isaac Duncan&rsquo;s parentage, and <b>his 1927 Indiana death certificate names his father and mother</b>. It is already indexed under Isaac E. Duncan, died 1927 in Lawrence County. If it names Oliver Perry Duncan and Frances Wright, you have a documented line to a Revolutionary patriot and the basis of a Sons of the American Revolution application. If it names anyone else, this entire branch comes off the tree.</p>
+<p>One caution about the sources above. The profile for Doshua gives her birthplace as Lincoln County, Kentucky in 1762, but that county was not created until 1780 and one of its own cited sources says Culpeper, Virginia instead. It also dates her marriage to 1786 while listing a first child born in 1780. Her name appears as Doshua, Dasha and Dorha. The Peyton parentage is corroborated through Winifred Bussell and is probably right, but the profile around it has been merged carelessly and should not be copied wholesale.</p>
+</div>
+
+<div class="true" style="border-left-color:#7a6a55;margin-top:34px">
+<h3 style="color:#7a6a55">How claims are graded here</h3>
+<p>This page now follows the Genealogical Proof Standard, which separates two things that are easy to run together: how well a <b>person</b> is documented, and how well the <b>link</b> from that person to the next generation is proven. They are not the same, and conflating them is how false lines get built.</p>
+<p>Philip Peyton makes the point. As a person he is thoroughly documented, with a DAR patriot number. As a link he is unproven, because the chain to you passes through a joint with no record behind it. Under the older grading he would have looked solid. Click any ancestor and the card now gives both judgments, with links rated Proven, Probable, Possible, Unresolved or Disproven.</p>
+<p>The same standard names the exact error behind both broken grafts above: merging same-name candidates without correlated discriminating evidence. A Howard daughter who does not exist was attached to this family on a name alone.</p>
+<p>One caution it also raises, which applies to the negative findings on this page: a search returning nothing is only evidence of absence once you have confirmed the search itself worked. Where no burial was found for Joshua Christenberry or Daniel Hillenburg, that is a gap in what was checked, not proof they are fictional.</p>
+</div>
+<p style="color:var(--soft);font-size:15px;margin-top:24px;max-width:760px">Membership of the SAR or DAR requires documented proof of every generation, not a compiled tree. On today&rsquo;s evidence an application would fail at the Duncan to Wright step and nowhere else.</p>
+</div></details></div></section>
+
+<style>
+#depth{background:var(--bg)}
+#depth .lede{max-width:760px;font-size:19px}
+#depth .ln{margin-top:26px;max-width:860px}
+#depth .ln h3{font-size:17px;margin-bottom:10px}
+#depth .bar{display:flex;height:30px;border-radius:3px;overflow:hidden;font-size:13px;line-height:30px;color:#fff}
+#depth .bar b{padding:0 10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:700}
+#depth .doc{background:#2b8791}#depth .nm{background:#7a6a55}#depth .un{background:#b93316;opacity:.78}
+#depth .cap{color:var(--soft);font-size:15px;margin-top:7px}
+#depth .key{margin-top:30px;color:var(--soft);font-size:15px;max-width:760px}
+#depth .key i{display:inline-block;width:12px;height:12px;border-radius:2px;margin:0 5px 0 14px;vertical-align:-1px}
+#depth .key i:first-of-type{margin-left:0}
+@media(max-width:620px){#depth .key span{display:block;margin:0 0 5px}#depth .key i{margin:0 7px 0 0}}
+</style>
+<section class="band" id="depth"><div class="in">
+<details class="fold"><summary><h2>How deep this actually goes</h2><p class="teaser">Where the Indiana line genuinely stops, and what is holding it there.</p><span class="chev" aria-hidden="true"></span></summary><div class="foldbody">
+<p class="lede">The tree holds ninety-one people, but depth and evidence are not the same thing. One of the longest branches turned out to belong to another family. This is where the line genuinely stops.</p>
+
+
+
+
+
+
+
+
+
+<div class="ln"><h3>Wilber, Reynolds, Duncan and Simpson</h3>
+<div class="bar"><b class="doc" style="flex:2.4">Documented to the mid 1800s</b><b class="un" style="flex:2.6">40 names with nothing behind them yet</b></div>
+<p class="cap">This is where the tree looks deepest and is weakest. John David Reynolds, Christopher Wilber and Lucinda have now been found in the census for Lawrence County, Illinois, which moves two of them across. The rest still wait. Searches for Joshua Christenberry in Roane County and Daniel Hillenburg return no burial matching the dates your aunt gives, under any spelling. That does not make them wrong. It means nothing yet supports them.</p></div>
+
+<p class="key"><span><i class="doc"></i>backed by a record</span> <span><i class="nm"></i>a name on a gravestone, nothing else</span> <span><i class="un"></i>unverified</span></p>
+
+</div></details></div></section>
+
+<style>
+#pull{background:var(--card)}
+#pull .lede{max-width:760px;font-size:19px}
+#pull ol{counter-reset:d;list-style:none;padding:0;margin:28px 0 0;max-width:860px}
+#pull ol li{counter-increment:d;border-top:1px solid var(--line);padding:18px 0 18px 46px;position:relative}
+#pull ol li::before{content:counter(d);position:absolute;left:0;top:18px;width:30px;height:30px;border-radius:50%;background:#2b8791;color:#fff;font-weight:700;font-size:15px;display:grid;place-items:center}
+#pull h3{font-size:17px}
+#pull .src{color:var(--soft);font-size:15px;margin-top:5px}
+#pull .yield{margin-top:9px}
+#pull .yield b{color:#2b8791}
+</style>
+<section class="band" id="pull"><div class="in">
+<details class="fold"><summary><h2>The document that would move this forward</h2><p class="teaser">The wall on this page has a record behind it, indexed and sitting one subscription away.</p><span class="chev" aria-hidden="true"></span></summary><div class="foldbody">
+<p class="lede">The Indiana line stops at a wall, and the wall is the usual one: the record exists, it is indexed, and its contents sit behind a subscription. It has been located and named.</p>
+<ol>
+
+
+<li><h3>Isaac E. Duncan&rsquo;s death certificate</h3>
+<p class="src">Indiana, U.S., Death Certificates. Died 1927, Lawrence County.</p>
+<p class="yield">Names <b>his father and mother</b>, which converts four unverified people on your mother&rsquo;s side into documented ones. Cheapest win available.</p></li>
+
+
+
+
+
+
+
+
+</ol>
+<p class="key" style="color:var(--soft);font-size:15px;margin-top:28px;max-width:760px">It is indexed on Ancestry, which most public libraries provide free on their own computers. Twenty minutes with it would do more for this tree than any amount of further searching from here, because it decides whether the Peyton line is yours.</p>
+</div></details></div></section>
+
+<style>
+#famous{background:var(--card)}
+#famous .lede{max-width:760px;font-size:19px}
+#famous table{border-collapse:collapse;margin-top:24px;width:100%;max-width:860px}
+#famous th,#famous td{text-align:left;padding:11px 14px 11px 0;border-bottom:1px solid var(--line);vertical-align:top;font-size:16px}
+#famous th{font-size:15px;font-weight:700;color:var(--soft);border-bottom-width:2px}
+#famous td.v{white-space:nowrap;font-weight:700;color:#b93316}
+#famous td.v.ok{color:#2b8791}
+#famous .true{margin-top:30px;max-width:760px;border-left:4px solid #2b8791;background:var(--bg);padding:18px 20px}
+#famous .true h3{color:#2b8791}#famous .true p{margin-top:9px}
+@media(max-width:600px){#famous table,#famous thead,#famous tbody,#famous tr,#famous th,#famous td{display:block}#famous thead{display:none}#famous tr{border-bottom:1px solid var(--line);padding:12px 0}#famous td{border:0;padding:3px 0}#famous td.v{white-space:normal}}
+</style>
+<section class="band" id="famous"><div class="in">
+<details class="fold"><summary><h2>Anyone famous?</h2><p class="teaser">Four claims tested. Three break. One is still standing.</p><span class="chev" aria-hidden="true"></span></summary><div class="foldbody">
+<p class="lede">No. Not one documented ancestor in this tree is a public figure. Here is every lead that was actually checked, so you can see it was looked for rather than waved away.</p>
+<table>
+<thead><tr><th>The lead</th><th>What was checked</th><th></th></tr></thead>
+<tbody>
+<tr><td><b>The Dukes of Norfolk</b><br>John Howard, died at Bosworth 1485</td><td>Traced through your aunt&rsquo;s tree to the joint at Lady Margaret Howard. The cited text of her supposed father&rsquo;s biography names all nine of his children and none is a Margaret. Full working in the section above.</td><td class="v">Broken</td></tr>
+<tr><td><b>Stephen Hillenburg</b><br>created SpongeBob SquarePants</td><td>Your 4th-great-grandmother was Roseanna Hillenburg, married in Indiana in 1837, daughter of a man recorded as Johann Daniel Hildenburg. Stephen Hillenburg was born in Lawton, Oklahoma in 1961 to Kelly Hillenburg and Nancy Dufour. Hillenburg is a common German surname, a variant of Hallenberg. Nothing links the families but the spelling.</td><td class="v">No link</td></tr>
+
+
+<tr><td><b>John Dillinger</b><br>bank robber, 1903 to 1934</td><td>He had no children. Beryl Hovious was his only wife, married 1924 and divorced 1929, so nobody descends from him and any tie would have to be cousinhood through a shared ancestor. His documented lines are Dillinger, Lancaster and Brown. Not one of those surnames appears anywhere among the 105 people in this tree. His family was in Marion County, around Indianapolis, and Mooresville in Morgan County; yours were in Monroe, Greene, Lawrence and Clay. Neighbouring, not overlapping.</td><td class="v">No link</td></tr>
+</tbody>
+</table>
+<p style="margin-top:22px;max-width:760px;color:var(--soft);font-size:16px">One honest loose end on Dillinger. His mother was a Lancaster, and there are Lancasters buried in Greene County, Indiana, where your Wilbers and Duncans lived. That is a coincidence of a common surname in a neighbouring county, not evidence, and no Lancaster appears in your own line. It is the kind of near miss that starts a family story, and it is checkable if you ever want to: find Mary Ellen Lancaster&rsquo;s parents and see whether they came from Greene County.</p>
+<p style="margin-top:14px;max-width:760px;color:var(--soft);font-size:16px">Worth saying plainly: Dillinger robbed banks across Indiana in 1933 and 1934 and became a folk figure there. A great many Hoosier families carry a story about being related to him, or hiding him, or playing ball against him. The stories are usually about proximity rather than blood.</p>
+<div class="true">
+<h3>What is true instead</h3>
+<p><b>Preston B. Simpson</b> enlisted in Company G of the 38th Indiana Infantry on 18 September 1861, a farmer of thirty. That is a documented Civil War service record, and it is the closest thing in this tree to a brush with history.</p>
+<p><b>Fred Reynolds</b> ran stone machines at the Maple Hill mill and belonged to Mill Workers&rsquo; Union No. 89. The limestone belt he worked in, across Monroe and Lawrence counties, supplied the Empire State Building, the Pentagon, the Lincoln Memorial and roughly thirty-five state capitols. Whether stone he personally cut went into any of those is not something the record can show, and it is not claimed here.</p>
+
+</div>
+</div></details></div></section>
+
+<style>
+#q{width:100%;max-width:420px;height:48px;padding:0 14px;margin-top:18px;border:1px solid var(--line);border-radius:4px;background:var(--card);font-size:17px}
+#list{list-style:none;padding:0;margin:20px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:0 36px}
+#filt{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+#filt button{font:600 14px/1 inherit;padding:9px 13px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;cursor:pointer;min-height:36px}
+#filt button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#list li{border-top:1px solid var(--line);padding:9px 0}#list button{min-height:32px}#list small{display:block;font-size:15px;color:var(--soft)}
+.foot{margin-top:28px;color:var(--soft);font-size:15px;max-width:80ch}
+</style>
+<section class="band" id="everyone"><div class="in"><h2>Everyone</h2><label for="q" style="display:block;margin-top:14px">Find by name or place</label><input id="q" type="search" autocomplete="off"><div id="filt"><button class="on" data-f="all">Everyone</button><button data-f="AB">Documented</button><button data-f="F">Unchecked</button><button data-f="C">Leads</button></div><p id="cnt" style="margin-top:14px;color:var(--soft);font-size:15px"></p><ul id="list"></ul>
+<p class="foot">Researched December 22, 2026 from published obituaries, Ancestry’s public index, Find a Grave and the tree your aunt keeps in her genealogy app. Memorial pages and compiled trees are written by other people and can be wrong, so each person below says what the claim rests on. No original document scans have been checked yet. Living people appear by first name only.</p></div></section>
+
+<script>
+{
+const G='https://www.findagrave.com/memorial/',A='https://www.ancestry.com/discoveryui-content/view/';
+const g=(id,s)=>['Find a Grave memorial',G+id+'/'+s];
+const FS=['FamilySearch and compiled Peyton genealogies','#peyton'];
+const DAR=['DAR Patriot Ancestor A089993','#peyton'];
+const C70=['1870 census, Monroe County, Indiana','https://www.ancestry.com/search/collections/7163/'];
+const C80=['1880 census, Lawrence County, Indiana','https://www.ancestry.com/search/collections/6742/'];
+const C50=["1850 census, Lawrence County, Illinois","https://www.ancestry.com/search/collections/8054/"];
+const C60=["1860 census, Greene County, Indiana","https://www.ancestry.com/search/collections/7667/"];
+const AUNT=['Your aunt’s tree (screenshots, Dec 2026)','#open'];
+const OB={ch:['Allen Funeral Home obituary, 2014','https://www.allencares.com/m/obituaries/Charles-FredrickWilber-26598/'],gw:['Herald-Times obituary of his brother George, 2022','https://www.heraldtimesonline.com/obituaries/psbn0174041'],nan:['Obituary of George’s sister Nancy, 1926',G+'12246196/nancy_ellen-crockett']};
+const MON='Monroe County, Indiana',LAW='Lawrence County, Indiana',GRE='Greene County, Indiana',OWE='Owen County, Indiana',WAY='Wayne County, Kentucky',IN='Indiana',KY='Kentucky';
+// gr: A documented, B reported on a memorial page, F from the family app, C unproven lead, G gap, L living
+const P={
+426:{n:'Philip Peyton',l:'Peyton',lk:'Probable',lkn:'Doshua is given as his daughter, and her mother is named as Winifred Bussell, who is independently recorded as his wife. Two sides naming the same woman is what lifts this above a surname match.',b:'about 1720',bp:'Amherst County, Virginia',d:'1787',gr:'C',t:'A Revolutionary patriot, recognised by the Daughters of the American Revolution as Patriot Ancestor A089993. Born in Amherst County, Virginia, son of Valentine Peyton. He married Winifred Bussell on 15 September 1748 in Stafford County. Four further Peyton generations are recorded above him, back to a Thomas Peyton born about 1585, but that part is tradition rather than record and is set out in the Peyton section rather than here.',e:'The man and his patriot status are documented. His descent to you is not. The chain passes through Frances Antonette Wright and Isaac Duncan, and that joint has no record behind it. Isaac\u2019s 1927 Indiana death certificate would settle it.',s:[DAR,FS]},
+427:{n:'Winifred Bussell Peyton',l:'Bussell',lk:'Probable',lkn:'Named on both sides of the join.',b:'about 1729',d:'1787',gr:'C',t:'Wife of Philip Peyton, married 15 September 1748 in Stafford County, Virginia. She is the reason the link to Doshua is worth taking seriously: the compiled record of Doshua\u2019s mother and the independent record of Philip Peyton\u2019s wife are the same woman.',e:'Named on both sides of the join, which is better evidence than a surname alone. The descent below her is still unproven.',s:[DAR,FS]},
+
+1:{n:'Zachary',l:'Brenner',gr:'L'},3:{n:'April',l:'Wilber',gr:'L'},
+6:{n:'Charles Fredrick Wilber',l:'Wilber',b:'September 13, 1933',bp:MON,d:'September 22, 2014',dp:MON,bu:'Valhalla Memory Gardens, Bloomington',gr:'A',t:'Born in Ellettsville, Indiana, the younger brother of Lloyd John. He was three when his mother died.',e:'His obituary names both parents, his wife Brenda, his daughter April and his grandson Zachary.',s:[OB.ch,g(136299884,'charles_fredrick-wilber'),OB.gw]},
+7:{n:'Brenda Jill Reynolds Wilber',l:'Reynolds',b:'January 16, 1940',bp:LAW,d:'September 29, 2019',dp:'California',bu:'Valhalla Memory Gardens, Bloomington',gr:'A',t:'Born in Bedford, Indiana, and later of Bloomington. She died in California and was buried in the same cemetery as Charles. Several records spell her married name Wilbur.',e:'Charles’s obituary names her as his wife. Her own 2019 notice gives her maiden name as Reynolds.',s:[g(216101199,'brenda_jill-wilbur'),OB.ch]},
+12:{n:'Lloyd Wilber',l:'Wilber',b:'August 26, 1889',bp:GRE,d:'April 24, 1978',dp:MON,bu:'Presbyterian Cemetery, Ellettsville',gr:'A',t:'A grandchild’s note on his memorial says he served with the 9th Engineers, Mounted, at El Paso in 1917, and that the family still has his photographs and medal. He married Mary Frances Duncan in Terre Haute on April 1, 1928.',e:'Named as father in the obituaries of two sons, Charles and George.',s:[OB.ch,OB.gw,g(38389566,'lloyd-wilber')]},
+13:{n:'Mary Frances Duncan Wilber',l:'Duncan',b:'1896 or 1898',bp:LAW,d:'May 2, 1937',dp:MON,bu:'Mount Pleasant Cemetery, Lawrence County',gr:'A',t:'Bedford High School, class of 1916. She lost her own mother at about two and died at about 39, when Charles was three.',e:'Named as mother in the obituaries of two sons. Her memorial says 1898, your aunt’s tree says 1896.',s:[OB.ch,OB.gw,g(47214232,'mary_frances-wilber'),AUNT]},
+14:{n:'Fred William Reynolds',l:'Reynolds',b:'December 21, 1897',bp:LAW,d:'May 30, 1982',dp:MON,bu:'Clear Creek Cemetery, Monroe County',gr:'A',t:'He ran a stone machine at the Maple Hill Stone Mill and belonged to Mill Workers’ Union No. 89. His obituary counts six daughters and four sons.',e:'His 1982 obituary, copied onto his memorial, lists Brenda Wilbur of Bloomington among his daughters.',s:[g(167156618,'fred_william-reynolds')]},
+15:{n:'Mary Lorene Simpson',l:'Simpson',b:'February 17, 1907',bp:MON,d:'April 29, 1993',dp:'Marion County, Indiana',bu:'Forest Lawn Memory Gardens, Greenwood',gr:'B',t:'Married Fred Reynolds in 1925 and is buried under the surname Richards. Fred’s widow in 1982 was Beryl, so both seem to have married again.',e:'Brenda’s and Lorene’s memorials link them as mother and daughter, and your aunt’s tree agrees. Brenda’s birth certificate, which is indexed, would prove it.',s:[g(165534517,'mary_lorene-richards'),['Brenda’s birth certificate index',A+'5079742:60871'],AUNT]},
+24:{n:'George Washington Wilber',l:'Wilber',b:'November 22, 1860',bp:'Greene County, Indiana',d:'April 15, 1942',dp:MON,bu:'Andrew Livingston Cemetery, Greene County',gr:'B',t:'Married Sarah Alice Stultz on January 26, 1884. His brother Monroe married in the same county less than four weeks later. His birthplace needs correcting: your aunt’s tree says McHenry County, Illinois, but his parents were enumerated in Greene County, Indiana in 1860, the year he was born. McHenry County does hold a large and unrelated Wilber family, which is the likely source of the mix-up.',e:'His memorial and hers both list Lloyd as a son, and your aunt’s tree agrees.',s:[g(16845221,'george_w-wilber'),AUNT]},
+25:{n:'Sarah Alice Stultz Wilber',l:'Stultz',b:'March 28, 1866 or 1867',bp:GRE,d:'February 9, 1936',dp:MON,bu:'Adel Cemetery, Owen County',gr:'B',t:'Mother of Orville, Harley, Rolla, Lloyd and Ross.',e:'The biography on her memorial lists Lloyd among her children.',s:[g(11073278,'sarah_alice-wilber'),AUNT]},
+26:{n:'Isaac Emerson Duncan',l:'Duncan',b:'June 1864',d:'January 23, 1927',bu:'Green Hill Cemetery, Bedford',gr:'B',t:'Widowed in 1900 with four small children.',e:'Mary Frances’s memorial calls her the daughter of Isaac E. Duncan. His own parents come from your aunt’s tree.',s:[g(123992809,'isaac_emerson-duncan'),g(47214232,'mary_frances-wilber'),AUNT]},
+27:{n:'Sarah Elizabeth Roberts Duncan',l:'Roberts',b:'June 6, 1861',bp:WAY,d:'April 24, 1900',dp:GRE,bu:'Castle Hill Cemetery, Greene County',gr:'B',t:'Known as Sis. She grew up in Kentucky and died at 38 in Switz City, leaving a husband and four small children. Her obituary remembers her as always jovial.',e:'Linked to Mary Frances by memorial pages. The dates fit: her youngest was born in 1900.',s:[g(12389713,'sarah_elizabeth-duncan')]},
+28:{n:'Lemuel Grant Reynolds',l:'Reynolds',b:'July 31, 1872',bp:LAW,d:'June 5, 1949',dp:MON,bu:'Clear Creek Cemetery, Monroe County',gr:'A',t:'Went by Grant. He farmed nine miles north of Bloomington and married Susie Conner on November 15, 1894.',e:'Fred’s obituary names his parents as Grant and Susie (Conners) Reynolds.',s:[g(52531644,'lemuel_grant-reynolds'),g(167156618,'fred_william-reynolds')]},
+29:{n:'Susan Jane “Susie” Conner Reynolds',l:'Conner',b:'February 2, 1875',bp:'Illinois',d:'May 19, 1957',dp:MON,bu:'Clear Creek Cemetery, Monroe County',gr:'A',t:'Her obituary counts 45 grandchildren and 20 great-grandchildren. The flower bearers at her funeral included Fern, Brenda and Janis Reynolds, most likely her granddaughters. Your grandmother was 17.',e:'Named in Fred’s obituary, and Fred is named in hers.',s:[g(67230985,'susan_jane-reynolds')]},
+30:{n:'William Simpson',l:'Simpson',b:'May 12, 1870',bp:LAW,d:'March 15, 1951',bu:'Beech Grove Cemetery, Bedford',gr:'B',t:'A quarryman at Sanders, Indiana. He was widowed in 1909 with five young children, counting newborn twins.',e:'His memorial lists Lorene among his children with Mary Nellie.',s:[g(52561604,'william-simpson')]},
+31:{n:'Mary Nellie McGlothlin Simpson',l:'McGlothlin',b:'March 2, 1882',bp:MON,d:'April 27, 1909',dp:MON,bu:'Clover Hill Cemetery, Harrodsburg',gr:'B',t:'Died at 27, two weeks after giving birth to twins. Lorene was two. Her grave has no stone.',e:'Memorials for her and her husband list Lorene. A 1909 newspaper report confirms the marriage and the young children.',s:[g(19315220,'mary_nellie-simpson')]},
+48:{n:'Joseph Wilber',l:'Wilber',b:'1831',d:'1865',gr:'B',t:'He died at about 34, leaving Hannah with five young children. The 1860 census for Greene County holds his household: Joseph born about 1831, Hannah about 1830, and children Lettitia 1853, Nancy L. 1855 and William M. 1858. He was born in Lawrence County, Illinois and had moved to Indiana by 1860.',e:'His daughter Nancy’s 1926 obituary names her parents, Hannah and Joseph Wilbur, and her brothers Monroe, George, Abner and Floyd. The 1860 census gives the household, and the 1850 Illinois census gives his parents.',s:[OB.nan,C60,C50]},
+49:{n:'Hannah Johnson Wilber',l:'Johnson',b:'May 8, 1830',bp:'Illinois',d:'March 20, 1914',dp:GRE,bu:'Andrew Livingston Cemetery, Greene County',gr:'A',t:'Widowed at about 34, she lived another forty-nine years. The 1860 census puts her in Greene County with Joseph and their first three children.',e:'Named in her daughter Nancy’s obituary, which also names George as a brother.',s:[g(239101769,'hannah-wilber'),OB.nan,C60]},
+50:{n:'Andrew Logan Stultz',l:'Stultz',b:'1845',bp:MON,d:'December 4, 1914',dp:MON,bu:'Adel Cemetery, Owen County',gr:'B',t:'Married Eliza Ooley on September 22, 1864, and had at least eleven children.',e:'Two separate family trees, on Find a Grave and FamilySearch, list Sarah Alice as his daughter, and your aunt’s agrees.',s:[g(11072485,'andrew_logan-stultz'),['FamilySearch page for a brother','https://ancestors.familysearch.org/en/LCPB-RNK/james-andrew-stultz-1880-1956'],AUNT]},
+51:{n:'Eliza Drucilla Ooley Stultz',l:'Ooley',b:'October 11, 1845',bp:OWE,d:'1909',bu:'Adel Cemetery, Owen County',gr:'B',t:'Two of her daughters, Sarah Alice and Eliza Jane, are recorded with the married name Wilber.',e:'Two separate family trees list Sarah Alice as her daughter.',s:[g(11073261,'eliza_drucilla-stultz'),AUNT]},
+52:{n:'Oliver Perry Duncan',l:'Duncan',lk:'Unresolved',lkn:'No record connects him to Isaac Duncan. This is the break in the Peyton claim, and the whole Revolutionary line hangs on it.',b:'1830',d:'1896',gr:'F',t:'Father of Isaac Emerson Duncan. This answers a question that was open an hour ago.',e:'From your aunt’s tree only. No record found yet. Isaac’s 1927 Indiana death certificate should name his parents.',s:[AUNT]},
+53:{n:'Frances Antonette Wright',l:'Wright',lk:'Unresolved',lkn:'Said to be Isaac Duncan’s mother and Moses Wright’s daughter. Neither statement appears in any record found.',b:'1841',d:'1870',gr:'F',t:'She died at about 29, when Isaac was six.',e:'From your aunt’s tree only.',s:[AUNT]},
+54:{n:'Benjamin Roberts',l:'Roberts',b:'January 23, 1830',d:'September 12, 1919',dp:WAY,bu:'Hutchinson Cemetery No. 2, Wayne County',gr:'A',t:'Married Mary Catherine Flinn in 1857 and later Frances Ann Hutchison. He lived to 89.',e:'The Greene County death register, copied onto Sarah’s memorial, names him as her father.',s:[g(29622973,'benjamin-roberts'),g(12389713,'sarah_elizabeth-duncan')]},
+55:{n:'Mary Catherine Flinn Roberts',l:'Flinn',b:'January 10, 1837',bp:WAY,d:'March 16, 1913',dp:WAY,bu:'Flynn Cemetery, Wayne County',gr:'A',t:'By 1870 she headed her own household. The 1880 census calls her a widow, yet Benjamin lived until 1919.',e:'The Greene County death register names Sarah’s mother as Mary C. Flinn. Find a Grave links Sarah to Benjamin’s second wife instead; the register and your aunt’s tree both say Flinn, so this tree follows them.',s:[g(59624382,'mary_catherine-roberts'),g(12389713,'sarah_elizabeth-duncan'),AUNT]},
+56:{n:'John David Reynolds',l:'Reynolds',lk:'Probable',lkn:'The 1870 Monroe County census puts him with Martha J.; the 1880 census shows her widowed with Lemuel in the household.',b:'about 1843',d:'1880',gr:'A',t:'Found at last. The 1870 census for Monroe County lists a John Reynolds born about 1843 living with a Martha J., which is this couple. By 1880 he is gone from the record and Martha heads her own household in Lawrence County with the children, which fits a death in 1880. He still has no known grave, and a descendant’s note on Martha’s memorial says one has never been found, but he is no longer a name without a document.',e:'The 1870 census puts him with Martha J. The 1880 census shows her without him, with Lemuel and two older children. The two together carry the dates your aunt gives.',s:[C70,C80,g(20723362,'martha_jane-reynolds')]},
+57:{n:'Martha Jane Christenberry Reynolds',l:'Christenberry',b:'May 10, 1840',bp:IN,d:'April 22, 1920',dp:'Clay County, Indiana',bu:'Hillenburg Cemetery, Monroe County',gr:'A',t:'Her second husband was Aquilla Oliver, but her stone says Reynolds. In the 1880 census she heads a Lawrence County household, newly widowed at about forty, with John W. born about 1867, Mary J. about 1868 and Lemuel G. about 1873.',e:'Memorial pages list Lemuel as her son, and the 1880 census puts him in her household as a boy of seven.',s:[g(20723362,'martha_jane-reynolds'),C70,C80]},
+58:{n:'Thomas Conner',l:'Conner',b:'1845',d:'1881',gr:'B',t:'Married Emimila Stewart in Monroe County on May 7, 1871, and died at about 36. His burial place is unknown. Your aunt’s tree supplies the dates.',e:'Emimila’s memorial cites the marriage book and page.',s:[g(80232630,'emimila-stillions'),AUNT]},
+59:{n:'Emimila “Emily” Stewart',l:'Stewart',b:'July 18, 1853',d:'September 9, 1908',dp:LAW,bu:'Chapel Hill Cemetery, Monroe County',gr:'B',t:'Married three times: Thomas Conner, Joseph East and Isaac Stillions. Your aunt’s tree calls her Emilia Stuart and dates her 1855 to 1909. The memorial carries a transcribed marriage record, so this tree follows it.',e:'Susie’s obituary names half-brothers called East, which fits Emimila’s second marriage.',s:[g(80232630,'emimila-stillions'),g(67230985,'susan_jane-reynolds')]},
+60:{n:'Preston B. Simpson',l:'Simpson',b:'February 15, 1831',d:'March 24, 1884',bu:'Connerley Switch Cemetery, Lawrence County',gr:'B',t:'A farmer who enlisted in Company G, 38th Indiana Infantry, on September 18, 1861. He fell ill in Nashville the next year, stayed on as a hospital steward and was discharged for disability.',e:'His memorial, drawing on census records, lists a son William born about 1870.',s:[g(43215320,'preston_b-simpson')]},
+61:{n:'Eliza E. Pearson Simpson',l:'Pearson',b:'1842 or 1846',bp:IN,d:'May 25, 1918',dp:MON,bu:'Clover Hill Cemetery, Harrodsburg',gr:'B',t:'Married Preston Simpson on September 15, 1859.',e:'Memorial pages list William as her son. Her birth year is disputed.',s:[g(86739541,'eliza_e-simpson')]},
+62:{n:'John G. McGlothlin',l:'McGlothlin',b:'February 8, 1843',bp:MON,d:'August 21, 1925',bu:'Clover Hill Cemetery, Harrodsburg',gr:'A',t:'He and Lucinda married in 1863 and had at least twelve children. Records also spell the name McLaughlin.',e:'The 1909 report of Mary Nellie’s death calls her the daughter of John McLaughlin of Harrodsburg.',s:[g(19313910,'john_g-mcglothlin'),g(19315220,'mary_nellie-simpson')]},
+63:{n:'Lucinda Zike McGlothlin',l:'Zike',b:'January 18, 1847',bp:MON,d:'February 16, 1933',bu:'Clover Hill Cemetery, Harrodsburg',gr:'B',t:'Lived to 86. Her sister Martha also married a McGlothlin.',e:'Memorial pages list Mary Nellie as her daughter.',s:[g(19302417,'lucinda-mcglothlin')]},
+96:{n:'Christopher Wilber',l:'Wilber',lk:'Probable',lkn:'The 1850 Lawrence County household holds Christopher, Lucinda and a son Joseph of the right age together, and Joseph appears with Hannah in Greene County in 1860.',b:'about 1801',d:'between 1850 and 1860',gr:'A',t:'Found. The 1850 census for Lawrence County, in southern Illinois, holds a household indexed under the spelling Willber: Christopher born about 1801, Lucinda born about 1801, and children Joseph about 1831, John 1836, Alexander 1838, Washington 1841, Isabel 1846 and Lucinda 1849. Three names and three birth years match your aunt’s tree at once, in one household, which is far stronger than a bare name match. He is gone by 1860.',e:'Your aunt named Christopher, Lucinda and their son Joseph. The census found all three together, which is independent confirmation rather than a repetition of her tree.',s:[C50,AUNT]},
+97:{n:'Lucinda Wilber',l:'Wilber',lk:'Probable',lkn:'Same household. Her maiden name, however, is unproven.',b:'about 1801',gr:'A',t:'In the same 1850 household, born about 1801. She appears to have been widowed and remarried: the 1860 census for the same county has a Lucinda Miller living with Alexander, Isabel and Lucinda, the three youngest Willber children by name and age. Her maiden name is a separate question. Your aunt gives Ooley, but no Ooley household appears in that county in 1850, so the surname is unconfirmed.',e:'The 1850 household is solid. The Ooley surname is not.',s:[C50,AUNT]},
+98:{n:'William Johnson',l:'Johnson',b:'1795',d:'1854',gr:'F',t:'Father of Hannah Johnson. His own parents are blank in your aunt’s tree.',e:'From your aunt’s tree only.',s:[AUNT]},
+99:{n:'Nancy Breedlove Johnson',l:'Breedlove',b:'1795',gr:'F',t:'Mother of Hannah Johnson.',e:'From your aunt’s tree only.',s:[AUNT]},
+100:{n:'John Harmon Stultz',l:'Stultz',b:'1804',d:'1886',gr:'B',t:'Andrew named his first son Harmon after him.',e:'Andrew’s memorial names his parents as Ann and Harmon Stultz. Your aunt’s tree gives the fuller name and dates.',s:[g(11072485,'andrew_logan-stultz'),AUNT]},
+101:{n:'Rosanna Ann Fish Stultz',l:'Fish',b:'1819',d:'1886',gr:'B',t:'She and John Harmon died the same year.',e:'Andrew’s memorial names his mother as Ann. Your aunt’s tree gives the fuller name and dates.',s:[g(11072485,'andrew_logan-stultz'),AUNT]},
+102:{n:'John Harrison Ooley',l:'Ooley',b:'September 1817',bp:'Green County, Kentucky',d:'June 1900',dp:IN,bu:'Adel Cemetery, Owen County',gr:'B',t:'Moved from Kentucky to Owen County, Indiana, where he married Lucy Franklin on November 3, 1839. He married Elizabeth Hogan in January 1850.',e:'His memorial and Eliza’s name each other, and your aunt’s tree agrees. It cites the 1850 census.',s:[g(11072400,'john-harrison-ooley'),AUNT]},
+103:{n:'Lucy M. Franklin Ooley',l:'Franklin',b:'1808',d:'1850',gr:'B',t:'Her last known child was born in 1848 and John had remarried by January 1850.',e:'Named as mother on Eliza’s memorial. Your aunt’s tree gives the dates.',s:[g(11073261,'eliza_drucilla-stultz'),AUNT]},
+104:{n:'George Smiley Duncan',l:'Duncan',b:'1792',d:'1865',gr:'F',t:'His middle name carries his mother’s surname, a common way of keeping a family name in use.',e:'From your aunt’s tree only.',s:[AUNT]},
+105:{n:'Dorcus Eveline Buster Duncan',l:'Buster',b:'1798',d:'1838',gr:'F',t:'She died at about 40.',e:'From your aunt’s tree only.',s:[AUNT]},
+106:{n:'Moses Wright',l:'Wright',lk:'Unresolved',lkn:'He is well attested as a son of Jesse Wright and Doshua Peyton. That Frances Antonette was his daughter is attested nowhere.',b:'1788',d:'September 17, 1871',gr:'C',t:'Said to be the father of Frances Antonette Wright. Compiled records place him at Monticello in Wayne County, Kentucky, which is worth noting: Wayne County is already in this tree, because Benjamin Roberts married Mary Catherine Flinn there in 1857 and their daughter Sarah married Isaac Duncan. The two families were in the same small county. Your aunt’s tree carries a photograph of him, a bearded man, so an original is somewhere in the family.',e:'He is well attested as a son of Jesse Wright and Doshua Peyton. What is not attested anywhere is that Frances Antonette was his daughter. That link comes from your aunt’s tree alone and is the weak point of the Peyton claim.',s:[FS,AUNT]},
+107:{n:'Sarah C. Nicholas Wright',l:'Nicholas',b:'1803',d:'1888',gr:'F',t:'Her surname is also written Nichols in the generation above.',e:'From your aunt’s tree only.',s:[AUNT]},
+110:{n:'Abraham Flinn',l:'Flinn',b:'1799',d:'1877',gr:'B',t:'Mary Catherine named her first son Abraham after him.',e:'Named on Mary Catherine’s memorial. Your aunt’s tree gives the dates.',s:[g(59624382,'mary_catherine-roberts'),AUNT]},
+111:{n:'Mary Catherine Pendley Flinn',l:'Pendley',b:'1814',d:'1869',gr:'B',t:'Called Polly on her daughter’s memorial.',e:'Named on Mary Catherine’s memorial. Your aunt’s tree gives the dates.',s:[g(59624382,'mary_catherine-roberts'),AUNT]},
+114:{n:'William Alexander Christenberry',l:'Christenberry',b:'1815',d:'1899',gr:'A',t:'He married Roseanna in Indiana in 1837. The family reached Indiana by way of Roane County, Tennessee, where censuses in 1850 and 1860 record Christenberrys under the spellings Chrisenberry and Crusenberry.',e:'Roseanna’s gravestone is inscribed “w/o Wm A.”, which names him without naming her children’s father outright. Your aunt’s tree supplies the full name and dates, and they fit.',s:[g(63796696,'roseanna-chrisenberry'),AUNT]},
+115:{n:'Roseanna Hillenburg Chrisenberry',l:'Hillenburg',b:'1815',d:'1880',gr:'B',t:'Her daughter Martha is buried in Hillenburg Cemetery, which carries the family name. Her stone reads “w/o Wm A.”',e:'Linked on Martha’s memorial, and the inscription names her husband.',s:[g(63796696,'roseanna-chrisenberry')]},
+118:{n:'William Stewart',l:'Stewart',gr:'B',t:'Father of Emimila.',e:'Named on Emimila’s memorial.',s:[g(80232630,'emimila-stillions')]},
+119:{n:'Catherine Deckard Stewart',l:'Deckard',gr:'B',t:'Mother of Emimila.',e:'Named on Emimila’s memorial.',s:[g(80232630,'emimila-stillions')]},
+120:{n:'Samuel Simpson',l:'Simpson',b:'about 1784',bp:'Tennessee',gr:'B',t:'His children were born from about 1826 to 1847.',e:'Listed as Preston’s father on his memorial.',s:[g(43215320,'preston_b-simpson')]},
+121:{n:'Nancy Simpson',l:'Nancy',b:'about 1808',bp:KY,gr:'B',t:'About 24 years younger than Samuel. Her maiden name is unknown.',e:'Listed as Preston’s mother on his memorial.',s:[g(43215320,'preston_b-simpson')]},
+124:{n:'Joseph McLaughlin',l:'McLaughlin',b:'1821',d:'1862',gr:'B',t:'Known as Joe. He died at about 41.',e:'Linked on John’s memorial.',s:[g(255104702,'joseph-mclaughlin')]},
+125:{n:'Ruth Johnson McLaughlin',l:'Johnson',b:'1818',d:'1906',gr:'B',t:'Outlived Joseph by more than forty years.',e:'Linked on John’s memorial.',s:[g(34790795,'ruth-mclaughlin')]},
+126:{n:'Jacob Zike III',l:'Zike',b:'1805',d:'1876',gr:'B',t:'The third Jacob in a row by his name, so two more generations may be traceable.',e:'Linked on Lucinda’s memorial.',s:[g(19613861,'jacob-zike')]},
+127:{n:'Mary Diana Baugh Zike',l:'Baugh',b:'1811',d:'1880',gr:'B',t:'Her known children were born from 1830 onward.',e:'Linked on Lucinda’s memorial.',s:[g(19613908,'mary_diana-zike')]},
+192:{n:'Owen Wilber',l:'Wilber',b:'1770',d:'1821',gr:'F',t:'The earliest Wilber in the tree.',e:'From your aunt’s tree only.',s:[AUNT]},
+193:{n:'Sarah Pearce Wilber',l:'Pearce',b:'1768',gr:'F',e:'From your aunt’s tree only.',s:[AUNT]},
+194:{n:'John Ooley',l:'Ooley',b:'1756',d:'1833',gr:'F',t:'Father of Lucinda Ooley, and possibly kin to the other Ooley line in this tree.',e:'From your aunt’s tree only.',s:[AUNT]},
+195:{n:'Martha Jane Carpenter Ooley',l:'Carpenter',b:'1765',d:'1836',gr:'F',e:'From your aunt’s tree only.',s:[AUNT]},
+198:{n:'John Samuel Breedlove',l:'Breedlove',b:'1761',d:'1827',gr:'F',e:'From your aunt’s tree only.',s:[AUNT]},
+199:{n:'Elisabeth Adams Breedlove',l:'Adams',b:'1776',d:'1841',gr:'F',e:'From your aunt’s tree only.',s:[AUNT]},
+200:{n:'William Stultz',l:'Stultz',b:'1752',gr:'F',t:'Born before the Declaration of Independence, the earliest birth year in the tree.',e:'From your aunt’s tree only.',s:[AUNT]},
+201:{n:'Elizabeth Steele Stultz',l:'Steele',b:'1761',d:'1857',gr:'F',t:'She lived to about 96.',e:'From your aunt’s tree only.',s:[AUNT]},
+202:{n:'Isaac Fish',l:'Fish',b:'1785',d:'1856',gr:'F',e:'From your aunt’s tree only.',s:[AUNT]},
+203:{n:'Elizabeth Kale Fish',l:'Kale',b:'1785',d:'1871',gr:'F',e:'From your aunt’s tree only.',s:[AUNT]},
+204:{n:'John Thomas Ooley',l:'Ooley',b:'1795',d:'1863',gr:'B',t:'His son was born in Green County, Kentucky, in 1817.',e:'Named on his son’s memorial. Your aunt’s tree gives the dates.',s:[g(11072400,'john-harrison-ooley'),AUNT]},
+205:{n:'Elsie Mann Ooley',l:'Mann',b:'1797',d:'1850',gr:'B',t:'Also recorded as Elsa or Alsa. A granddaughter, Alyca Jane, was called Elsie.',e:'Named on her son’s memorial. Your aunt’s tree gives the dates.',s:[g(11072400,'john-harrison-ooley'),AUNT]},
+208:{n:'George L. Duncan Sr.',l:'Duncan',b:'1759',d:'1826',gr:'F',e:'From your aunt’s tree only.',s:[AUNT]},
+209:{n:'Catherine Smiley Duncan',l:'Smiley',b:'1765',d:'1830',gr:'F',t:'Her surname became her grandson’s middle name.',e:'From your aunt’s tree only.',s:[AUNT]},
+210:{n:'David Buster',l:'Buster',b:'1760',d:'1806',gr:'F',e:'From your aunt’s tree only.',s:[AUNT]},
+211:{n:'Frances Pierce Buster',l:'Pierce',b:'1760',d:'1834',gr:'F',e:'From your aunt’s tree only.',s:[AUNT]},
+212:{n:'Jesse John Wright',l:'Wright',lk:'Probable',lkn:'Moses is recorded as their son in compiled genealogies, consistently.',b:'1764',d:'1830',gr:'C',t:'Married Doshua Peyton on 7 April 1786. Their children included Moses, born 1788.',e:'Compiled records give the marriage and the children. His place in your own line depends entirely on the unproven Duncan link two generations below.',s:[FS,AUNT]},
+213:{n:'Doshua Peyton Wright',l:'Peyton',lk:'Probable',lkn:'Same, and her own parentage is corroborated through Winifred Bussell.',b:'May 12, 1762',d:'after 1830',gr:'C',t:'The door to the Peyton claim. Her parents are given as Philip Peyton and Winifred Bussell, and Winifred Bussell is independently recorded as the wife of the Philip Peyton who is a DAR patriot. That corroboration is what lifts this above a bare surname match. Handle the rest of her profile carefully: it gives her birthplace as Lincoln County, Kentucky in 1762, though that county was not created until 1780, and one of its own sources says Culpeper, Virginia instead. It also dates her marriage to 1786 while listing a first child born in 1780. Her name appears as Doshua, Dasha and Dorha.',e:'Two independent sites name the same couple as her parents. The profile around that fact has been merged carelessly.',s:[FS,AUNT]},
+214:{n:'Francis Nichols',l:'Nichols',b:'1767',d:'1846',gr:'F',e:'From your aunt’s tree only.',s:[AUNT]},
+215:{n:'Rachael Cooper Nichols',l:'Cooper',b:'1768',d:'1855',gr:'F',e:'From your aunt’s tree only.',s:[AUNT]},
+220:{n:'Hezekiah Flynn',l:'Flynn',b:'1762',d:'1809',gr:'F',t:'The spelling moves between Flinn and Flynn down the generations.',e:'From your aunt’s tree only.',s:[AUNT]},
+221:{n:'Elizabeth Casada Flynn',l:'Casada',b:'1777',d:'1835',gr:'F',e:'From your aunt’s tree only.',s:[AUNT]},
+222:{n:'John Pendley',l:'Pendley',b:'1787',d:'1833',gr:'F',e:'From your aunt’s tree only.',s:[AUNT]},
+223:{n:'Rebecca Jane Lane Pendley',l:'Lane',b:'1788',d:'1866',gr:'F',e:'From your aunt’s tree only.',s:[AUNT]},
+112:{n:'John M. Reynolds',l:'Reynolds',b:'1812',d:'1857',gr:'F',t:'He died at about 45, when his son John David was fourteen.',e:'From your aunt’s tree only.',s:[AUNT]},
+113:{n:'Nancy Jane Vest Reynolds',l:'Vest',b:'1825',d:'1910',gr:'F',t:'Widowed young, she outlived her husband by more than fifty years.',e:'From your aunt’s tree only.',s:[AUNT]},
+224:{n:'Glover Reynolds',l:'Reynolds',b:'1778',gr:'F',t:'The earliest Reynolds named in the tree.',e:'From your aunt’s tree only.',s:[AUNT]},
+225:{n:'Elizabeth McKenzie Reynolds',l:'McKenzie',b:'1780',d:'1865',gr:'F',e:'From your aunt’s tree only.',s:[AUNT]},
+226:{n:'Obadiah Lawrence Vest',l:'Vest',b:'1787',d:'1863',gr:'F',e:'From your aunt’s tree only.',s:[AUNT]},
+227:{n:'Rachel McKnight Vest',l:'McKnight',b:'1792',d:'1831',gr:'F',t:'She died at about 39.',e:'From your aunt’s tree only.',s:[AUNT]},
+228:{n:'Joshua Moses Christenberry',l:'Christenberry',b:'1771',d:'1854',gr:'F',t:'Of Roane County, Tennessee. The 1850 and 1860 censuses there record his household under the spellings Chrisenberry and Crusenberry, which is how the surname drifted.',e:'From your aunt’s tree, with Tennessee censuses that fit but name no link to this family.',s:[AUNT]},
+229:{n:'Delilah Henson Christenberry',l:'Henson',b:'1782',bp:'North Carolina',d:'1851 or 1860',gr:'F',t:'The Henson surname is where your aunt’s tree turns toward English nobility. See the section on that claim below, which does not hold up.',e:'From your aunt’s tree and other compiled trees, which disagree about her death year. One Ancestry tree marks this link as supported by a DNA match, which would be worth asking her about.',s:[AUNT]},
+230:{n:'Johann Daniel Hildenburg',l:'Hildenburg',b:'1752',d:'1819',gr:'F',t:'The German spelling of the name that became Hillenburg, and then the name of a cemetery in Monroe County, Indiana.',e:'From your aunt’s tree only.',s:[AUNT]},
+231:{n:'Mary Barbara Shrader Hildenburg',l:'Shrader',b:'1767',d:'1855',gr:'F',e:'From your aunt’s tree only.',s:[AUNT]}
+};
+const T=[
+['1752','William Stultz is born, the earliest birth in the tree.',200],
+['1817','John Harrison Ooley is born in Green County, Kentucky.',102],
+['1857','Benjamin Roberts marries Mary Catherine Flinn in Wayne County, Kentucky.',54],
+['1861','Preston Simpson, a farmer of 30, enlists in the 38th Indiana Infantry.',60],
+['1837','William Christenberry marries Roseanna Hillenburg in Indiana.',114],
+['1865','Joseph Wilber dies at about 34, leaving Hannah with five children.',48],
+['1900','Sarah Elizabeth Duncan dies at 38. Her daughter Mary Frances is about two.',27],
+['1909','Mary Nellie Simpson dies two weeks after having twins. Her daughter Lorene is two.',31],
+['1917','Lloyd Wilber serves with the mounted engineers at El Paso, by a grandchild’s account.',12],
+['1937','Mary Frances Wilber dies in Ellettsville. Her son Charles is three.',13],
+['1982','Fred Reynolds, retired from the Maple Hill Stone Mill, dies at 84.',14]
+];
+const Q=[
+['Isaac Duncan’s death certificate has been located','It exists: Indiana death certificates record Isaac E. Duncan, died 1927 in Lawrence County, which is the right family and the right county. The certificate names a father and mother, but the index hides those fields without an Ancestry subscription. This is the single cheapest way to convert four unverified ancestors into documented ones.',52],
+['George Wilber was not born in McHenry County','His parents Joseph and Hannah were enumerated in Greene County, Indiana in the 1860 census, the year he was born, and no Wilber household in McHenry County matches them. McHenry County does hold a large, unrelated Wilber family, which is probably where the error came from. Worth correcting in her app.',24],
+['Was George Wilber born in November 1860?','His brother Monroe’s memorial says March 29, 1860, under eight months earlier. At least one date is wrong.',24],
+['How old was Eliza Pearson?','A birth in December 1846 would make her 12 at her wedding in 1859. The ages in her husband’s record point to about 1842.',61],
+['Which Ooley line is which?','Lucinda Ooley married a Wilber about 1830, and two generations later Eliza Ooley’s daughter married a Wilber too. The two Ooley lines may join further back.',97],
+['Where is John David Reynolds buried?','A descendant wrote on his wife’s memorial that his grave has never been found, and a search of Indiana burials for his dates turns up nothing. His name and dates rest on your aunt’s tree alone.',56],
+['When did Delilah Henson die?','Compiled trees say 1851 or 1860, and a Delila Chrisenberry appears in the Roane County, Tennessee census of 1860. A Tennessee death or probate record would settle it.',229]
+];
+const DONE=[
+['Sarah Roberts’s mother','The Greene County death register says Mary C. Flinn, and your aunt’s tree agrees. Find a Grave links her to the second wife instead.',55]
+];
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const gen=n=>Math.floor(Math.log2(n)),ids=Object.keys(P).map(Number);
+const ord=i=>i+({1:'st',2:'nd',3:'rd'}[i%10>3||(i%100>10&&i%100<14)?0:i%10]||'th');
+const rel=n=>{const k=gen(n),w=n%2?'mother':'father';return n===1?'You':k===1?'Your '+w:k===2?'Your grand'+w:k===3?'Your great-grand'+w:`Your ${ord(k-2)} great-grand${w}`};
+const known=ids.filter(n=>'ABFC'.includes(P[n].gr)),docs=known.filter(n=>'AB'.includes(P[n].gr)),fromapp=known.filter(n=>P[n].gr==='F'),leads=known.filter(n=>P[n].gr==='C');
+{const tot=docs.length+fromapp.length+leads.length,pc=n=>(n/tot*100).toFixed(2)+'%';
+$('sum').innerHTML=`<p class="hed">${known.length} ancestors, nine generations deep.</p>
+<div class="ebar" role="img" aria-label="${docs.length} documented, ${fromapp.length} unchecked, ${leads.length} unproven leads">
+ <i class="e1" style="width:${pc(docs.length)}"></i><i class="e2" style="width:${pc(fromapp.length)}"></i><i class="e3" style="width:${pc(leads.length)}"></i></div>
+<ul class="ekey">
+ <li><span class="s1"></span><b>${docs.length}</b> stand on a record: an obituary, a gravestone, a death register, a census</li>
+ <li><span class="s2"></span><b>${fromapp.length}</b> come from your aunt’s tree and have never been checked</li>
+ <li><span class="s3"></span><b>${leads.length}</b> are real people whose link to you is unproven</li>
+</ul>`;}
+const span=n=>[P[n].b,P[n].d].map(x=>x?(x.match(/\d{4}/)||[''])[0]:'');
+const yrs=n=>{const p=P[n];if(p.gr==='L')return'Living';const [b,d]=span(n);return b||d?`${b?(/about|or/.test(p.b)?'about ':'')+b:'?'} to ${d||'?'}`:'Dates unknown'};
+const col=n=>{if(n===1)return'#fff';if(n===3)return'#d8e6e4';if(n===6)return'#9fd3d9';if(n===7)return'#dcd6c4';const q=n>>Math.max(0,gen(n)-3);return q===12?'#7ec4cc':q===13?'#e9a857':q===14?'#cfc8b6':q===15?'#a8c6a1':'#d8e6e4'};
+let cur=4;
+const kids=n=>[2*n,2*n+1].filter(k=>P[k]);
+const wt=n=>{const k=kids(n);return k.length?k.reduce((a,c)=>a+wt(c),0):(n>>(gen(n)-1))===2?1.7:1};
+const cv=document.createElement('canvas').getContext('2d');cv.font='600 13px "Source Sans 3",sans-serif';
+function draw(){
+ const s=$('fan'),W=s.clientWidth;if(!W)return;
+ const tall=W<700,R=tall?W-6:W/2-4,r0=tall?34:Math.max(40,R*.1),rw=(R-r0)/8,H=tall?2*R*.98:R+6,cx=tall?4:W/2,cy=tall?H/2:R+4,a0=tall?-Math.PI*.49:-Math.PI,sw=tall?Math.PI*.98:Math.PI;
+ s.setAttribute('viewBox',`0 0 ${W} ${H}`);s.style.height=H+'px';
+ let o='',tx='';const pt=(r,a)=>`${(cx+r*Math.cos(a)).toFixed(1)} ${(cy+r*Math.sin(a)).toFixed(1)}`;
+ const put=(n,a,b)=>{const p=P[n],k=gen(n),i=k?r0+(k-1)*rw:0,e=r0+k*rw,big=b-a>Math.PI*.99?1:0;
+  const lead='CG'.includes(p.gr);
+  o+=`<path data-n="${n}" class="${n===cur?'on':''}" tabindex="-1" fill="${lead?'transparent':col(n)}" fill-opacity="${p.gr==='B'?.72:p.gr==='F'?.5:1}" ${lead?'style="stroke:#ff8a6b;stroke-dasharray:5 4"':''} d="M${pt(i,a)}A${i} ${i} 0 ${big} 1 ${pt(i,b)}L${pt(e,b)}A${e} ${e} 0 ${big} 0 ${pt(e,a)}Z"><title>${esc(p.n)} \u2014 ${esc(rel(n))}, ${esc(yrs(n))}</title></path>`;
+  const m=(a+b)/2,rm=(i+e)/2,lab=k<2?p.n:p.gr==='G'?'?':p.l,w=cv.measureText(lab).width,arc=(b-a)*rm;
+  const f=lead?' style="fill:#ffd2c6"':'';
+  if(n===1)tx+=tall?'':`<text x="${cx}" y="${cy-10}" text-anchor="middle">You</text>`;
+  else if(w<rw-6&&arc>15){let d=m*180/Math.PI;if(Math.cos(m)<0)d+=180;tx+=`<text${f} transform="translate(${pt(rm,m)})rotate(${d})" text-anchor="middle" dy=".35em">${esc(lab)}</text>`}
+  else if(w<arc-8&&rw>16){let d=m*180/Math.PI+90;if(Math.sin(m)>.05)d+=180;tx+=`<text${f} transform="translate(${pt(rm,m)})rotate(${d})" text-anchor="middle" dy=".35em">${esc(lab)}</text>`}
+  else if(k>1&&arc>15&&rw>30){let x=lab;while(x.length>3&&cv.measureText(x+'…').width>rw-6)x=x.slice(0,-1);let d=m*180/Math.PI;if(Math.cos(m)<0)d+=180;tx+=`<text${f} transform="translate(${pt(rm,m)})rotate(${d})" text-anchor="middle" dy=".35em">${esc(x)}…</text>`}
+  const t=wt(n);let q=a;for(const c of kids(n)){const z=q+(b-a)*wt(c)/t;put(c,q,z);q=z}};
+ put(1,a0,a0+sw);s.innerHTML=o+tx;
+ const bb=s.getBBox(),y0=bb.y-4,h=bb.height+8;s.setAttribute('viewBox',`0 ${y0} ${W} ${h}`);s.style.height=h+'px';
+ const on=s.querySelector('.on');if(on)s.insertBefore(on,s.querySelector('text'));
+}
+const btn=(n,w)=>P[n]?`<button data-go="${n}">${w}: ${esc(P[n].n)}</button>`:'';
+function show(n,go){cur=n;const p=P[n];
+ const row=(k,v)=>v?`<dt>${k}</dt><dd>${esc(v)}</dd>`:'';
+ const gw={A:'Documented',B:'Reported on a memorial page',F:'From your aunt’s tree, not yet checked',C:'Person documented, link to you unproven',G:'Missing',L:''}[p.gr];
+ const lkw={Proven:'#2b8791',Probable:'#2b8791',Possible:'#7a6a55',Disproven:'#b93316'}[p.lk];
+ $('card').innerHTML=`<div class="in"><div><h2><small>${rel(n)}</small>${esc(p.n)}</h2>${p.gr==='L'?'<p style="margin-top:12px">Living. Details are left out on purpose.</p>':`<dl>${row('Born',[p.b,p.bp].filter(Boolean).join(', '))}${row('Died',[p.d,p.dp].filter(Boolean).join(', '))}${row('Buried',p.bu)}</dl>`}</div><div>${p.t?`<p>${esc(p.t)}</p>`:''}${p.e?`<div class="proof"><b>${gw}</b><p>${esc(p.e)}</p>${p.lk?`<p class="lk" style="margin-top:10px;font-size:15px"><b style="color:${lkw}">Link to the next generation: ${esc(p.lk)}.</b> ${esc(p.lkn||'')}</p>`:''}<div class="src">${p.s.map(x=>`<a href="${esc(x[1])}"${x[1][0]==='#'?'':' target="_blank" rel="noopener"'}>${esc(x[0])}</a>`).join('')}</div></div>`:''}<div class="step">${n>1?btn(n>>1,'Child'):''}${btn(2*n,'Father')}${btn(2*n+1,'Mother')}</div></div></div>`;
+ $('card').scrollTop=0;paint();draw();if(go)$('tree').scrollIntoView();}
+
+const pathTo=n=>{const a=[];let k=n;while(k>=1){a.unshift(k);k=k>>1}return a};
+function paint(){
+ const a=pathTo(cur);
+ $('path').innerHTML=a.map((k,i)=>{const p=P[k];const nm=k===1?'You':esc(p.n.split(' ').slice(0,2).join(' '));
+  return (i?`<span class="sep">&rsaquo;</span>`:'')+(k===cur?`<b>${nm}</b>`:`<button data-g="${k}">${nm}</button>`)}).join('');
+}
+$('path').addEventListener('click',e=>{const b=e.target.closest('[data-g]');if(b)show(+b.dataset.g)});
+const deepest=()=>Object.keys(P).map(Number).sort((x,y)=>gen(y)-gen(x)||x-y)[0];
+$('bDeep').onclick=()=>show(deepest(),1);
+$('bMe').onclick=()=>show(1,1);
+$('bRand').onclick=()=>{const k=Object.keys(P).map(Number).filter(n=>n!==cur&&P[n].gr!=='L');show(k[Math.random()*k.length|0],1)};
+addEventListener('keydown',e=>{
+ if(/^(INPUT|TEXTAREA)$/.test(document.activeElement.tagName))return;
+ const sib=cur%2?cur-1:cur+1;let t=null;
+ if(e.key==='ArrowUp')t=P[2*cur]?2*cur:(P[2*cur+1]||null)&&2*cur+1;
+ else if(e.key==='ArrowDown')t=cur>1?cur>>1:null;
+ else if(e.key==='ArrowLeft'||e.key==='ArrowRight')t=cur>1&&P[sib]?sib:null;
+ else return;
+ if(t){e.preventDefault();show(t)}
+});
+
+// ---- GEDCOM 5.5.1 export ----
+const GMON=['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV','DEC'];
+const gdate=v=>{if(!v)return'';let t=v.trim();
+ const approx=/^(about|abt|after|before)\b/i.test(t)||/\bor\b/.test(t);
+ const m=t.match(/([A-Za-z]+)\s+(\d{1,2}),\s*(\d{4})/);
+ let out='';
+ if(m){const mi=GMON.findIndex(x=>m[1].slice(0,3).toUpperCase()===x);if(mi>=0)out=`${+m[2]} ${GMON[mi]} ${m[3]}`}
+ if(!out){const m2=t.match(/^([A-Za-z]+)\s+(\d{4})$/);if(m2){const mi=GMON.findIndex(x=>m2[1].slice(0,3).toUpperCase()===x);if(mi>=0)out=`${GMON[mi]} ${m2[2]}`}}
+ if(!out){const y=t.match(/\d{4}/);if(y)out=y[0]}
+ if(!out)return'';
+ if(/^before\b/i.test(t))return'BEF '+out;
+ if(/^after\b/i.test(t))return'AFT '+out;
+ return approx?'ABT '+out:out};
+const gname=n=>{const p=P[n],f=p.n;const sur=p.l&&p.l!=='Mary'?p.l:'';
+ if(!sur)return f.replace(/[\/]/g,' ');
+ const i=f.lastIndexOf(sur);
+ return i<0?`${f} //`:`${f.slice(0,i).trim()} /${sur}/${f.slice(i+sur.length).trim()}`.replace(/\s+/g,' ')};
+const gnote=n=>{const p=P[n],b=[];
+ if(p.t)b.push(p.t); if(p.e)b.push('Evidence: '+p.e);
+ b.push('Status: '+({A:'Documented',B:'Reported on a memorial page',F:'From the family app, unchecked',C:'Person documented, link unproven',G:'Gap',L:'Living'}[p.gr]||'?'));
+ if(p.lk)b.push('Link to next generation: '+p.lk+(p.lkn?' \u2014 '+p.lkn:''));
+ (p.s||[]).forEach(x=>{if(x[1][0]!=='#')b.push('Source: '+x[0]+' '+x[1])});
+ return b.join('\n')};
+const cont=(tag,txt)=>txt.split('\n').map((ln,i)=>{
+ const out=[];let first=i===0?tag:'1 CONT';let t=ln;
+ while(t.length>200){out.push(first+' '+t.slice(0,200));t=t.slice(200);first='1 CONC'}
+ out.push(first+' '+t);return out.join('\n')}).join('\n');
+function gedcom(){
+ const L=['0 HEAD','1 SOUR Wilber-family-tree','2 NAME The Wilber family tree','1 GEDC','2 VERS 5.5.1','2 FORM LINEAGE-LINKED','1 CHAR UTF-8','1 DATE '+new Date().toDateString().slice(4).replace(/(\w+) (\d+) (\d+)/,(m,a,b,c)=>`${+b} ${a.toUpperCase()} ${c}`)];
+ const has=n=>!!P[n];
+ ids.forEach(n=>{const p=P[n];
+  L.push(`0 @I${n}@ INDI`);
+  L.push('1 NAME '+gname(n));
+  L.push('1 SEX '+(n===1?'M':n%2?'F':'M'));
+  if(p.gr==='L'){L.push('1 NOTE Living. Details withheld.')}
+  else{
+   const b=gdate(p.b),d=gdate(p.d);
+   if(b||p.bp){L.push('1 BIRT');if(b)L.push('2 DATE '+b);if(p.bp)L.push('2 PLAC '+p.bp)}
+   if(d||p.dp){L.push('1 DEAT');if(d)L.push('2 DATE '+d);if(p.dp)L.push('2 PLAC '+p.dp)}
+   if(p.bu){L.push('1 BURI');L.push('2 PLAC '+p.bu)}
+   const nt=gnote(n);if(nt)L.push(cont('1 NOTE',nt));
+  }
+  if(has(2*n)||has(2*n+1))L.push(`1 FAMC @F${n}@`);
+  if(n>1)L.push(`1 FAMS @F${n>>1}@`);
+ });
+ ids.forEach(n=>{if(!(has(2*n)||has(2*n+1)))return;
+  L.push(`0 @F${n}@ FAM`);
+  if(has(2*n))L.push(`1 HUSB @I${2*n}@`);
+  if(has(2*n+1))L.push(`1 WIFE @I${2*n+1}@`);
+  L.push(`1 CHIL @I${n}@`);
+ });
+ L.push('0 TRLR');
+ return L.join('\n')+'\n';
+}
+const DLP=(window.claude&&claude.use)?claude.use('downloads').catch(()=>null):Promise.resolve(null);
+const saveLocal=txt=>{const b=new Blob([txt],{type:'text/plain;charset=utf-8'}),a=document.createElement('a');
+ a.href=URL.createObjectURL(b);a.download='wilber-family-tree.ged';document.body.appendChild(a);a.click();a.remove();
+ setTimeout(()=>URL.revokeObjectURL(a.href),4000)};
+const flash=(el,msg,back)=>{el.textContent=msg;setTimeout(()=>{el.textContent=back},2600)};
+$('bGed').onclick=async()=>{
+ const b=$('bGed'),txt=gedcom();b.disabled=true;b.textContent='Preparing\u2026';
+ try{
+  const DL=await DLP;
+  if(DL&&DL.save){await DL.save({filename:'wilber-family-tree.ged',data:txt});flash(b,'Saved \u2713','Download GEDCOM')}
+  else{saveLocal(txt);flash(b,'Downloaded \u2713','Download GEDCOM')}
+ }catch(e){flash(b,'Save declined','Download GEDCOM')}
+ b.disabled=false;
+};
+// ---- deep links ----
+const applyHash=()=>{const m=location.hash.match(/^#p(\d+)$/);if(m&&P[+m[1]])show(+m[1],1)};
+addEventListener('hashchange',applyHash);
+$('bLink').onclick=async()=>{
+ const u=location.href.replace(/#.*$/,'')+'#p'+cur;
+ try{await navigator.clipboard.writeText(u)}catch(e){}
+ $('bLink').textContent='Link copied \u2713';setTimeout(()=>$('bLink').textContent='Copy link to this person',2600);
+};
+
+// ---- which section am I in ----
+{const links=[...document.querySelectorAll('.nav a')];
+ const map=new Map(links.map(a=>[a.getAttribute('href').slice(1),a]));
+ const secs=[...map.keys()].map(id=>document.getElementById(id)).filter(Boolean);
+ let active=null;
+ const mark=id=>{if(id===active)return;active=id;
+  links.forEach(a=>a.removeAttribute('aria-current'));
+  const a=map.get(id);if(a){a.setAttribute('aria-current','true');
+   const nav=a.parentElement,l=a.offsetLeft,rr=l+a.offsetWidth;
+   if(l<nav.scrollLeft||rr>nav.scrollLeft+nav.clientWidth)nav.scrollTo({left:Math.max(0,l-16),behavior:'smooth'})}};
+ const io=new IntersectionObserver(es=>{
+  const vis=es.filter(e=>e.isIntersecting).sort((x,y)=>x.boundingClientRect.top-y.boundingClientRect.top);
+  if(vis.length)mark(vis[0].target.id);
+ },{rootMargin:'-20% 0px -65% 0px',threshold:0});
+ secs.forEach(x=>io.observe(x));}
+
+// ---- lifespans ----
+{const sv=$('lsvg');
+ const LC={'#7ec4cc':'#4e99a2','#e9a857':'#c0762a','#cfc8b6':'#9c9484','#a8c6a1':'#5f8a59','#9fd3d9':'#4e99a2','#dcd6c4':'#9c9484','#d8e6e4':'#7a8f94','#fff':'#6b6b6b'};
+ const lcol=n=>LC[col(n)]||'#6b6b6b';
+ const rows=ids.map(n=>{const [b,d]=span(n);return{n,b:b?+b:null,d:d?+d:null}})
+   .filter(x=>x.b).sort((a,b)=>a.b-b.b||a.n-b.n);
+ const Y0=1700,Y1=2030,W=1000,RH=8,GAP=4,TOP=30,BOT=26;
+ const H=TOP+rows.length*(RH+GAP)+BOT;
+ const x=y=>(y-Y0)/(Y1-Y0)*W;
+ const base=TOP-8, foot=H-BOT+14;
+ let o='';
+ o+=`<rect class="war" x="${x(1861)}" y="${base}" width="${x(1865)-x(1861)}" height="${foot-base-10}"/>`;
+ for(let yy=1700;yy<=2000;yy+=50){
+  o+=`<line class="rule" x1="${x(yy)}" y1="${base}" x2="${x(yy)}" y2="${foot-10}"/>`;
+  o+=`<text class="yr" x="${x(yy)+5}" y="${base-7}">${yy}</text>`;}
+ o+=`<text class="warlab" x="${x(1866)}" y="${foot}">Civil War, when Preston Simpson enlisted</text>`;
+ rows.forEach((rw,i)=>{
+  const p=P[rw.n],yTop=TOP+i*(RH+GAP);
+  const open=!rw.d;
+  const end=rw.d!=null?rw.d:(p.gr==='L'?2026:rw.b+6);
+  const x1=x(rw.b),x2=Math.max(x(end),x1+3),w=x2-x1;
+  const lead='CG'.includes(p.gr),op=open?.3:p.gr==='F'?.45:p.gr==='B'?.8:1;
+  o+=`<rect class="life" data-n="${rw.n}" x="${x1.toFixed(1)}" y="${yTop}" width="${w.toFixed(1)}" height="${RH}" rx="1.5"`
+    +` fill="${lead?'none':lcol(rw.n)}" fill-opacity="${op}"`
+    +(lead?` stroke="#c4603f" stroke-width="1" stroke-dasharray="4 3"`:``)
+    +`><title>${esc(p.n)}, ${esc(yrs(rw.n))}</title></rect>`;
+  const lab=p.gr==='L'?p.n.split(' ')[0]:(p.l||p.n.split(' ').pop());
+  const inside=!open&&w>lab.length*6.6+16;
+  o+=`<text class="nm${inside?'':' out'}" x="${(inside?x1+8:x2+7).toFixed(1)}" y="${yTop+RH-0.5}">${esc(lab)}</text>`;
+ });
+ sv.setAttribute('viewBox',`0 0 ${W+135} ${H}`);
+ sv.innerHTML=o;
+ sv.addEventListener('click',e=>{const t=e.target.closest('[data-n]');if(t)show(+t.dataset.n,1)});
+}
+$('fan').addEventListener('click',e=>{const t=e.target.closest('[data-n]');if(t)show(+t.dataset.n)});
+document.addEventListener('click',e=>{const t=e.target.closest('[data-go]');if(t)show(+t.dataset.go,!t.closest('#card'))});
+$('tl').innerHTML=T.map(([y,t,n])=>`<li><b>${y==='1752'?'<span style="font-size:17px">about</span> ':''}${y}</b><div>${esc(t)}<br><button data-go="${n}">${esc(P[n].n)}</button></div></li>`).join('');
+$('gaps').innerHTML=Q.map(([h,t,n])=>`<article><h3>${esc(h)}</h3><p>${esc(t)}</p><button data-go="${n}">See ${esc(P[n].n)}</button></article>`).join('')+DONE.map(([h,t,n])=>`<article class="done"><h3>Answered: ${esc(h)}</h3><p>${esc(t)}</p><button data-go="${n}">See ${esc(P[n].n)}</button></article>`).join('');
+const C={};known.forEach(n=>[P[n].bp,P[n].dp].forEach(x=>{if(x)C[x]=(C[x]||0)+1}));
+const top=Object.entries(C).sort((a,b)=>b[1]-a[1]),mx=top[0][1];
+const reg=k=>/England|Gloucester/i.test(k)?0:/Virginia|Carolina/i.test(k)?1:/Kentucky|Tennessee/i.test(k)?2:3;
+const RC=['#8a6fae','#c0762a','#9c9484','#4e99a2'],RN=['England','Virginia and the Carolinas','Kentucky and Tennessee','Indiana, Illinois and the west'];
+$('pl').innerHTML=top.map(([k,v])=>`<div>${esc(k)}<span><i style="width:${v/mx*88}%;background:${RC[reg(k)]}"></i>${v}</span></div>`).join('');
+$('plkey').innerHTML=RN.map((n,i)=>`<li><span style="background:${RC[i]}"></span>${n}</li>`).join('');
+const line=n=>`<li><button data-go="${n}">${esc(P[n].n)}</button><small>${rel(n)}. ${yrs(n)}</small></li>`,all=ids.filter(n=>n>1).sort((a,b)=>a-b);
+let fsel='all';
+const find=()=>{const q=$('q').value.trim().toLowerCase();
+ const r=all.filter(n=>(fsel==='all'||fsel.includes(P[n].gr))&&(P[n].n+' '+P[n].l+' '+[P[n].bp,P[n].dp,P[n].bu].join(' ')).toLowerCase().includes(q));
+ $('list').innerHTML=r.map(line).join('')||'<li>No one matches that yet.</li>';
+ $('cnt').textContent=r.length===all.length?`All ${r.length} people, the three living among them`:`${r.length} of ${all.length} people`};
+$('filt').addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(!b)return;
+ fsel=b.dataset.f;[...$('filt').children].forEach(x=>x.classList.toggle('on',x===b));find()});
+$('q').addEventListener('input',find);find();
+addEventListener('claude:export',e=>e.detail.setRows('#list',all.map(n=>({Name:P[n].n,Relation:rel(n),Born:[P[n].b,P[n].bp].filter(Boolean).join(', '),Died:[P[n].d,P[n].dp].filter(Boolean).join(', '),Buried:P[n].bu||'',Basis:{A:'Documented',B:'Memorial page',F:'Aunt\u2019s tree',C:'Lead',G:'Gap',L:'Living'}[P[n].gr],Notes:P[n].t||'',Evidence:P[n].e||'',Sources:(P[n].s||[]).map(x=>x[1]).filter(x=>x[0]!=='#').join(' ')}))));
+show(6);
+applyHash();
+const ioEnd=new IntersectionObserver(([e])=>$('card').classList.toggle('dock',!e.isIntersecting&&e.boundingClientRect.top>0));ioEnd.observe($('end'));
+const roFan=new ResizeObserver(draw);roFan.observe($('fan').parentElement);
+document.fonts?.ready.then(draw);
+}
+</script>
+</body>
+</html>

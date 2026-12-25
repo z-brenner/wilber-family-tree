@@ -1,0 +1,1400 @@
+0 HEAD
+1 SOUR Wilber-family-tree
+2 NAME The Wilber family tree
+1 GEDC
+2 VERS 5.5.1
+2 FORM LINEAGE-LINKED
+1 CHAR UTF-8
+1 DATE 24 DEC 2026
+0 @I1@ INDI
+1 NAME Zachary //
+1 SEX M
+1 NOTE Living. Details withheld.
+1 FAMC @F1@
+0 @I3@ INDI
+1 NAME April //
+1 SEX F
+1 NOTE Living. Details withheld.
+1 FAMC @F3@
+1 FAMS @F1@
+0 @I6@ INDI
+1 NAME Charles Fredrick /Wilber/
+1 SEX M
+1 BIRT
+2 DATE 13 SEP 1933
+2 PLAC Monroe County, Indiana
+1 DEAT
+2 DATE 22 SEP 2014
+2 PLAC Monroe County, Indiana
+1 BURI
+2 PLAC Valhalla Memory Gardens, Bloomington
+1 NOTE Born in Ellettsville, Indiana, the younger brother of Lloyd John. He was three when his mother died.
+1 CONT Evidence: His obituary names both parents, his wife Brenda, his daughter April and his grandson Zachary.
+1 CONT Status: Documented
+1 CONT Source: Allen Funeral Home obituary, 2014 https://www.allencares.com/m/obituaries/Charles-FredrickWilber-26598/
+1 CONT Source: Find a Grave memorial https://www.findagrave.com/memorial/136299884/charles_fredrick-wilber
+1 CONT Source: Herald-Times obituary of his brother George, 2022 https://www.heraldtimesonline.com/obituaries/psbn0174041
+1 FAMC @F6@
+1 FAMS @F3@
+0 @I7@ INDI
+1 NAME Brenda Jill /Reynolds/Wilber
+1 SEX F
+1 BIRT
+2 DATE 16 JAN 1940
+2 PLAC Lawrence County, Indiana
+1 DEAT
+2 DATE 29 SEP 2019
+2 PLAC California
+1 BURI
+2 PLAC Valhalla Memory Gardens, Bloomington
+1 NOTE Born in Bedford, Indiana, and later of Bloomington. She died in California and was buried in the same cemetery as Charles. Several records spell her married name Wilbur.
+1 CONT Evidence: Charles’s obituary names her as his wife. Her own 2019 notice gives her maiden name as Reynolds.
+1 CONT Status: Documented
+1 CONT Source: Find a Grave memorial https://www.findagrave.com/memorial/216101199/brenda_jill-wilbur
+1 CONT Source: Allen Funeral Home obituary, 2014 https://www.allencares.com/m/obituaries/Charles-FredrickWilber-26598/
+1 FAMC @F7@
+1 FAMS @F3@
+0 @I12@ INDI
+1 NAME Lloyd /Wilber/
+1 SEX M
+1 BIRT
+2 DATE 26 AUG 1889
+2 PLAC Greene County, Indiana
+1 DEAT
+2 DATE 24 APR 1978
+2 PLAC Monroe County, Indiana
+1 BURI
+2 PLAC Presbyterian Cemetery, Ellettsville
+1 NOTE A grandchild’s note on his memorial says he served with the 9th Engineers, Mounted, at El Paso in 1917, and that the family still has his photographs and medal. He married Mary Frances Duncan in Terre
+1 CONC  Haute on April 1, 1928.
+1 CONT Evidence: Named as father in the obituaries of two sons, Charles and George.
+1 CONT Status: Documented
+1 CONT Source: Allen Funeral Home obituary, 2014 https://www.allencares.com/m/obituaries/Charles-FredrickWilber-26598/
+1 CONT Source: Herald-Times obituary of his brother George, 2022 https://www.heraldtimesonline.com/obituaries/psbn0174041
+1 CONT Source: Find a Grave memorial https://www.findagrave.com/memorial/38389566/lloyd-wilber
+1 FAMC @F12@
+1 FAMS @F6@
+0 @I13@ INDI
+1 NAME Mary Frances /Duncan/Wilber
+1 SEX F
+1 BIRT
+2 DATE ABT 1896
+2 PLAC Lawrence County, Indiana
+1 DEAT
+2 DATE 2 MAY 1937
+2 PLAC Monroe County, Indiana
+1 BURI
+2 PLAC Mount Pleasant Cemetery, Lawrence County
+1 NOTE Bedford High School, class of 1916. She lost her own mother at about two and died at about 39, when Charles was three.
+1 CONT Evidence: Named as mother in the obituaries of two sons. Her memorial says 1898, your aunt’s tree says 1896.
+1 CONT Status: Documented
+1 CONT Source: Allen Funeral Home obituary, 2014 https://www.allencares.com/m/obituaries/Charles-FredrickWilber-26598/
+1 CONT Source: Herald-Times obituary of his brother George, 2022 https://www.heraldtimesonline.com/obituaries/psbn0174041
+1 CONT Source: Find a Grave memorial https://www.findagrave.com/memorial/47214232/mary_frances-wilber
+1 FAMC @F13@
+1 FAMS @F6@
+0 @I14@ INDI
+1 NAME Fred William /Reynolds/
+1 SEX M
+1 BIRT
+2 DATE 21 DEC 1897
+2 PLAC Lawrence County, Indiana
+1 DEAT
+2 DATE 30 MAY 1982
+2 PLAC Monroe County, Indiana
+1 BURI
+2 PLAC Clear Creek Cemetery, Monroe County
+1 NOTE He ran a stone machine at the Maple Hill Stone Mill and belonged to Mill Workers’ Union No. 89. His obituary counts six daughters and four sons.
+1 CONT Evidence: His 1982 obituary, copied onto his memorial, lists Brenda Wilbur of Bloomington among his daughters.
+1 CONT Status: Documented
+1 CONT Source: Find a Grave memorial https://www.findagrave.com/memorial/167156618/fred_william-reynolds
+1 FAMC @F14@
+1 FAMS @F7@
+0 @I15@ INDI
+1 NAME Mary Lorene /Simpson/
+1 SEX F
+1 BIRT
+2 DATE 17 FEB 1907
+2 PLAC Monroe County, Indiana
+1 DEAT
+2 DATE 29 APR 1993
+2 PLAC Marion County, Indiana
+1 BURI
+2 PLAC Forest Lawn Memory Gardens, Greenwood
+1 NOTE Married Fred Reynolds in 1925 and is buried under the surname Richards. Fred’s widow in 1982 was Beryl, so both seem to have married again.
+1 CONT Evidence: Brenda’s and Lorene’s memorials link them as mother and daughter, and your aunt’s tree agrees. Brenda’s birth certificate, which is indexed, would prove it.
+1 CONT Status: Reported on a memorial page
+1 CONT Source: Find a Grave memorial https://www.findagrave.com/memorial/165534517/mary_lorene-richards
+1 CONT Source: Brenda’s birth certificate index https://www.ancestry.com/discoveryui-content/view/5079742:60871
+1 FAMC @F15@
+1 FAMS @F7@
+0 @I24@ INDI
+1 NAME George Washington /Wilber/
+1 SEX M
+1 BIRT
+2 DATE 22 NOV 1860
+2 PLAC Greene County, Indiana
+1 DEAT
+2 DATE 15 APR 1942
+2 PLAC Monroe County, Indiana
+1 BURI
+2 PLAC Andrew Livingston Cemetery, Greene County
+1 NOTE Married Sarah Alice Stultz on January 26, 1884. His brother Monroe married in the same county less than four weeks later. His birthplace needs correcting: your aunt’s tree says McHenry County, Illinoi
+1 CONC s, but his parents were enumerated in Greene County, Indiana in 1860, the year he was born. McHenry County does hold a large and unrelated Wilber family, which is the likely source of the mix-up.
+1 CONT Evidence: His memorial and hers both list Lloyd as a son, and your aunt’s tree agrees.
+1 CONT Status: Reported on a memorial page
+1 CONT Source: Find a Grave memorial https://www.findagrave.com/memorial/16845221/george_w-wilber
+1 FAMC @F24@
+1 FAMS @F12@
+0 @I25@ INDI
+1 NAME Sarah Alice /Stultz/Wilber
+1 SEX F
+1 BIRT
+2 DATE ABT 28 MAR 1866
+2 PLAC Greene County, Indiana
+1 DEAT
+2 DATE 9 FEB 1936
+2 PLAC Monroe County, Indiana
+1 BURI
+2 PLAC Adel Cemetery, Owen County
+1 NOTE Mother of Orville, Harley, Rolla, Lloyd and Ross.
+1 CONT Evidence: The biography on her memorial lists Lloyd among her children.
+1 CONT Status: Reported on a memorial page
+1 CONT Source: Find a Grave memorial https://www.findagrave.com/memorial/11073278/sarah_alice-wilber
+1 FAMC @F25@
+1 FAMS @F12@
+0 @I26@ INDI
+1 NAME Isaac Emerson /Duncan/
+1 SEX M
+1 BIRT
+2 DATE JUN 1864
+1 DEAT
+2 DATE 23 JAN 1927
+1 BURI
+2 PLAC Green Hill Cemetery, Bedford
+1 NOTE Widowed in 1900 with four small children.
+1 CONT Evidence: Mary Frances’s memorial calls her the daughter of Isaac E. Duncan. His own parents come from your aunt’s tree.
+1 CONT Status: Reported on a memorial page
+1 CONT Source: Find a Grave memorial https://www.findagrave.com/memorial/123992809/isaac_emerson-duncan
+1 CONT Source: Find a Grave memorial https://www.findagrave.com/memorial/47214232/mary_frances-wilber
+1 FAMC @F26@
+1 FAMS @F13@
+0 @I27@ INDI
+1 NAME Sarah Elizabeth /Roberts/Duncan
+1 SEX F
+1 BIRT
+2 DATE 6 JUN 1861
+2 PLAC Wayne County, Kentucky
+1 DEAT
+2 DATE 24 APR 1900
+2 PLAC Greene County, Indiana
+1 BURI
+2 PLAC Castle Hill Cemetery, Greene County
+1 NOTE Known as Sis. She grew up in Kentucky and died at 38 in Switz City, leaving a husband and four small children. Her obituary remembers her as always jovial.
+1 CONT Evidence: Linked to Mary Frances by memorial pages. The dates fit: her youngest was born in 1900.
+1 CONT Status: Reported on a memorial page
+1 CONT Source: Find a Grave memorial https://www.findagrave.com/memorial/12389713/sarah_elizabeth-duncan
+1 FAMC @F27@
+1 FAMS @F13@
+0 @I28@ INDI
+1 NAME Lemuel Grant /Reynolds/
+1 SEX M
+1 BIRT
+2 DATE 31 JUL 1872
+2 PLAC Lawrence County, Indiana
+1 DEAT
+2 DATE 5 JUN 1949
+2 PLAC Monroe County, Indiana
+1 BURI
+2 PLAC Clear Creek Cemetery, Monroe County
+1 NOTE Went by Grant. He farmed nine miles north of Bloomington and married Susie Conner on November 15, 1894.
+1 CONT Evidence: Fred’s obituary names his parents as Grant and Susie (Conners) Reynolds.
+1 CONT Status: Documented
+1 CONT Source: Find a Grave memorial https://www.findagrave.com/memorial/52531644/lemuel_grant-reynolds
+1 CONT Source: Find a Grave memorial https://www.findagrave.com/memorial/167156618/fred_william-reynolds
+1 FAMC @F28@
+1 FAMS @F14@
+0 @I29@ INDI
+1 NAME Susan Jane “Susie” /Conner/Reynolds
+1 SEX F
+1 BIRT
+2 DATE 2 FEB 1875
+2 PLAC Illinois
+1 DEAT
+2 DATE 19 MAY 1957
+2 PLAC Monroe County, Indiana
+1 BURI
+2 PLAC Clear Creek Cemetery, Monroe County
+1 NOTE Her obituary counts 45 grandchildren and 20 great-grandchildren. The flower bearers at her funeral included Fern, Brenda and Janis Reynolds, most likely her granddaughters. Your grandmother was 17.
+1 CONT Evidence: Named in Fred’s obituary, and Fred is named in hers.
+1 CONT Status: Documented
+1 CONT Source: Find a Grave memorial https://www.findagrave.com/memorial/67230985/susan_jane-reynolds
+1 FAMC @F29@
+1 FAMS @F14@
+0 @I30@ INDI
+1 NAME William /Simpson/
+1 SEX M
+1 BIRT
+2 DATE 12 MAY 1870
+2 PLAC Lawrence County, Indiana
+1 DEAT
+2 DATE 15 MAR 1951
+1 BURI
+2 PLAC Beech Grove Cemetery, Bedford
+1 NOTE A quarryman at Sanders, Indiana. He was widowed in 1909 with five young children, counting newborn twins.
+1 CONT Evidence: His memorial lists Lorene among his children with Mary Nellie.
+1 CONT Status: Reported on a memorial page
+1 CONT Source: Find a Grave memorial https://www.findagrave.com/memorial/52561604/william-simpson
+1 FAMC @F30@
+1 FAMS @F15@
+0 @I31@ INDI
+1 NAME Mary Nellie /McGlothlin/Simpson
+1 SEX F
+1 BIRT
+2 DATE 2 MAR 1882
+2 PLAC Monroe County, Indiana
+1 DEAT
+2 DATE 27 APR 1909
+2 PLAC Monroe County, Indiana
+1 BURI
+2 PLAC Clover Hill Cemetery, Harrodsburg
+1 NOTE Died at 27, two weeks after giving birth to twins. Lorene was two. Her grave has no stone.
+1 CONT Evidence: Memorials for her and her husband list Lorene. A 1909 newspaper report confirms the marriage and the young children.
+1 CONT Status: Reported on a memorial page
+1 CONT Source: Find a Grave memorial https://www.findagrave.com/memorial/19315220/mary_nellie-simpson
+1 FAMC @F31@
+1 FAMS @F15@
+0 @I48@ INDI
+1 NAME Joseph /Wilber/
+1 SEX M
+1 BIRT
+2 DATE 1831
+1 DEAT
+2 DATE 1865
+1 NOTE He died at about 34, leaving Hannah with five young children. The 1860 census for Greene County holds his household: Joseph born about 1831, Hannah about 1830, and children Lettitia 1853, Nancy L. 185
+1 CONC 5 and William M. 1858. He was born in Lawrence County, Illinois and had moved to Indiana by 1860.
+1 CONT Evidence: His daughter Nancy’s 1926 obituary names her parents, Hannah and Joseph Wilbur, and her brothers Monroe, George, Abner and Floyd. The 1860 census gives the household, and the 1850 Illinois c
+1 CONC ensus gives his parents.
+1 CONT Status: Reported on a memorial page
+1 CONT Source: Obituary of George’s sister Nancy, 1926 https://www.findagrave.com/memorial/12246196/nancy_ellen-crockett
+1 CONT Source: 1860 census, Greene County, Indiana https://www.ancestry.com/search/collections/7667/
+1 CONT Source: 1850 census, Lawrence County, Illinois https://www.ancestry.com/search/collections/8054/
+1 FAMC @F48@
+1 FAMS @F24@
+0 @I49@ INDI
+1 NAME Hannah /Johnson/Wilber
+1 SEX F
+1 BIRT
+2 DATE 8 MAY 1830
+2 PLAC Illinois
+1 DEAT
+2 DATE 20 MAR 1914
+2 PLAC Greene County, Indiana
+1 BURI
+2 PLAC Andrew Livingston Cemetery, Greene County
+1 NOTE Widowed at about 34, she lived another forty-nine years. The 1860 census puts her in Greene County with Joseph and their first three children.
+1 CONT Evidence: Named in her daughter Nancy’s obituary, which also names George as a brother.
+1 CONT Status: Documented
+1 CONT Source: Find a Grave memorial https://www.findagrave.com/memorial/239101769/hannah-wilber
+1 CONT Source: Obituary of George’s sister Nancy, 1926 https://www.findagrave.com/memorial/12246196/nancy_ellen-crockett
+1 CONT Source: 1860 census, Greene County, Indiana https://www.ancestry.com/search/collections/7667/
+1 FAMC @F49@
+1 FAMS @F24@
+0 @I50@ INDI
+1 NAME Andrew Logan /Stultz/
+1 SEX M
+1 BIRT
+2 DATE 1845
+2 PLAC Monroe County, Indiana
+1 DEAT
+2 DATE 4 DEC 1914
+2 PLAC Monroe County, Indiana
+1 BURI
+2 PLAC Adel Cemetery, Owen County
+1 NOTE Married Eliza Ooley on September 22, 1864, and had at least eleven children.
+1 CONT Evidence: Two separate family trees, on Find a Grave and FamilySearch, list Sarah Alice as his daughter, and your aunt’s agrees.
+1 CONT Status: Reported on a memorial page
+1 CONT Source: Find a Grave memorial https://www.findagrave.com/memorial/11072485/andrew_logan-stultz
+1 CONT Source: FamilySearch page for a brother https://ancestors.familysearch.org/en/LCPB-RNK/james-andrew-stultz-1880-1956
+1 FAMC @F50@
+1 FAMS @F25@
+0 @I51@ INDI
+1 NAME Eliza Drucilla /Ooley/Stultz
+1 SEX F
+1 BIRT
+2 DATE 11 OCT 1845
+2 PLAC Owen County, Indiana
+1 DEAT
+2 DATE 1909
+1 BURI
+2 PLAC Adel Cemetery, Owen County
+1 NOTE Two of her daughters, Sarah Alice and Eliza Jane, are recorded with the married name Wilber.
+1 CONT Evidence: Two separate family trees list Sarah Alice as her daughter.
+1 CONT Status: Reported on a memorial page
+1 CONT Source: Find a Grave memorial https://www.findagrave.com/memorial/11073261/eliza_drucilla-stultz
+1 FAMC @F51@
+1 FAMS @F25@
+0 @I52@ INDI
+1 NAME Oliver Perry /Duncan/
+1 SEX M
+1 BIRT
+2 DATE 1830
+1 DEAT
+2 DATE 1896
+1 NOTE Father of Isaac Emerson Duncan. This answers a question that was open an hour ago.
+1 CONT Evidence: From your aunt’s tree only. No record found yet. Isaac’s 1927 Indiana death certificate should name his parents.
+1 CONT Status: From the family app, unchecked
+1 CONT Link to next generation: Unresolved — No record connects him to Isaac Duncan. This is the break in the Peyton claim, and the whole Revolutionary line hangs on it.
+1 FAMC @F52@
+1 FAMS @F26@
+0 @I53@ INDI
+1 NAME Frances Antonette /Wright/
+1 SEX F
+1 BIRT
+2 DATE 1841
+1 DEAT
+2 DATE 1870
+1 NOTE She died at about 29, when Isaac was six.
+1 CONT Evidence: From your aunt’s tree only.
+1 CONT Status: From the family app, unchecked
+1 CONT Link to next generation: Unresolved — Said to be Isaac Duncan’s mother and Moses Wright’s daughter. Neither statement appears in any record found.
+1 FAMC @F53@
+1 FAMS @F26@
+0 @I54@ INDI
+1 NAME Benjamin /Roberts/
+1 SEX M
+1 BIRT
+2 DATE 23 JAN 1830
+1 DEAT
+2 DATE 12 SEP 1919
+2 PLAC Wayne County, Kentucky
+1 BURI
+2 PLAC Hutchinson Cemetery No. 2, Wayne County
+1 NOTE Married Mary Catherine Flinn in 1857 and later Frances Ann Hutchison. He lived to 89.
+1 CONT Evidence: The Greene County death register, copied onto Sarah’s memorial, names him as her father.
+1 CONT Status: Documented
+1 CONT Source: Find a Grave memorial https://www.findagrave.com/memorial/29622973/benjamin-roberts
+1 CONT Source: Find a Grave memorial https://www.findagrave.com/memorial/12389713/sarah_elizabeth-duncan
+1 FAMS @F27@
+0 @I55@ INDI
+1 NAME Mary Catherine /Flinn/Roberts
+1 SEX F
+1 BIRT
+2 DATE 10 JAN 1837
+2 PLAC Wayne County, Kentucky
+1 DEAT
+2 DATE 16 MAR 1913
+2 PLAC Wayne County, Kentucky
+1 BURI
+2 PLAC Flynn Cemetery, Wayne County
+1 NOTE By 1870 she headed her own household. The 1880 census calls her a widow, yet Benjamin lived until 1919.
+1 CONT Evidence: The Greene County death register names Sarah’s mother as Mary C. Flinn. Find a Grave links Sarah to Benjamin’s second wife instead; the register and your aunt’s tree both say Flinn, so this 
+1 CONC tree follows them.
+1 CONT Status: Documented
+1 CONT Source: Find a Grave memorial https://www.findagrave.com/memorial/59624382/mary_catherine-roberts
+1 CONT Source: Find a Grave memorial https://www.findagrave.com/memorial/12389713/sarah_elizabeth-duncan
+1 FAMC @F55@
+1 FAMS @F27@
+0 @I56@ INDI
+1 NAME John David /Reynolds/
+1 SEX M
+1 BIRT
+2 DATE ABT 1843
+1 DEAT
+2 DATE 1880
+1 NOTE Found at last. The 1870 census for Monroe County lists a John Reynolds born about 1843 living with a Martha J., which is this couple. By 1880 he is gone from the record and Martha heads her own househ
+1 CONC old in Lawrence County with the children, which fits a death in 1880. He still has no known grave, and a descendant’s note on Martha’s memorial says one has never been found, but he is no longer a nam
+1 CONC e without a document.
+1 CONT Evidence: The 1870 census puts him with Martha J. The 1880 census shows her without him, with Lemuel and two older children. The two together carry the dates your aunt gives.
+1 CONT Status: Documented
+1 CONT Link to next generation: Probable — The 1870 Monroe County census puts him with Martha J.; the 1880 census shows her widowed with Lemuel in the household.
+1 CONT Source: 1870 census, Monroe County, Indiana https://www.ancestry.com/search/collections/7163/
+1 CONT Source: 1880 census, Lawrence County, Indiana https://www.ancestry.com/search/collections/6742/
+1 CONT Source: Find a Grave memorial https://www.findagrave.com/memorial/20723362/martha_jane-reynolds
+1 FAMC @F56@
+1 FAMS @F28@
+0 @I57@ INDI
+1 NAME Martha Jane /Christenberry/Reynolds
+1 SEX F
+1 BIRT
+2 DATE 10 MAY 1840
+2 PLAC Indiana
+1 DEAT
+2 DATE 22 APR 1920
+2 PLAC Clay County, Indiana
+1 BURI
+2 PLAC Hillenburg Cemetery, Monroe County
+1 NOTE Her second husband was Aquilla Oliver, but her stone says Reynolds. In the 1880 census she heads a Lawrence County household, newly widowed at about forty, with John W. born about 1867, Mary J. about 
+1 CONC 1868 and Lemuel G. about 1873.
+1 CONT Evidence: Memorial pages list Lemuel as her son, and the 1880 census puts him in her household as a boy of seven.
+1 CONT Status: Documented
+1 CONT Source: Find a Grave memorial https://www.findagrave.com/memorial/20723362/martha_jane-reynolds
+1 CONT Source: 1870 census, Monroe County, Indiana https://www.ancestry.com/search/collections/7163/
+1 CONT Source: 1880 census, Lawrence County, Indiana https://www.ancestry.com/search/collections/6742/
+1 FAMC @F57@
+1 FAMS @F28@
+0 @I58@ INDI
+1 NAME Thomas /Conner/
+1 SEX M
+1 BIRT
+2 DATE 1845
+1 DEAT
+2 DATE 1881
+1 NOTE Married Emimila Stewart in Monroe County on May 7, 1871, and died at about 36. His burial place is unknown. Your aunt’s tree supplies the dates.
+1 CONT Evidence: Emimila’s memorial cites the marriage book and page.
+1 CONT Status: Reported on a memorial page
+1 CONT Source: Find a Grave memorial https://www.findagrave.com/memorial/80232630/emimila-stillions
+1 FAMS @F29@
+0 @I59@ INDI
+1 NAME Emimila “Emily” /Stewart/
+1 SEX F
+1 BIRT
+2 DATE 18 JUL 1853
+1 DEAT
+2 DATE 9 SEP 1908
+2 PLAC Lawrence County, Indiana
+1 BURI
+2 PLAC Chapel Hill Cemetery, Monroe County
+1 NOTE Married three times: Thomas Conner, Joseph East and Isaac Stillions. Your aunt’s tree calls her Emilia Stuart and dates her 1855 to 1909. The memorial carries a transcribed marriage record, so this tr
+1 CONC ee follows it.
+1 CONT Evidence: Susie’s obituary names half-brothers called East, which fits Emimila’s second marriage.
+1 CONT Status: Reported on a memorial page
+1 CONT Source: Find a Grave memorial https://www.findagrave.com/memorial/80232630/emimila-stillions
+1 CONT Source: Find a Grave memorial https://www.findagrave.com/memorial/67230985/susan_jane-reynolds
+1 FAMC @F59@
+1 FAMS @F29@
+0 @I60@ INDI
+1 NAME Preston B. /Simpson/
+1 SEX M
+1 BIRT
+2 DATE 15 FEB 1831
+1 DEAT
+2 DATE 24 MAR 1884
+1 BURI
+2 PLAC Connerley Switch Cemetery, Lawrence County
+1 NOTE A farmer who enlisted in Company G, 38th Indiana Infantry, on September 18, 1861. He fell ill in Nashville the next year, stayed on as a hospital steward and was discharged for disability.
+1 CONT Evidence: His memorial, drawing on census records, lists a son William born about 1870.
+1 CONT Status: Reported on a memorial page
+1 CONT Source: Find a Grave memorial https://www.findagrave.com/memorial/43215320/preston_b-simpson
+1 FAMC @F60@
+1 FAMS @F30@
+0 @I61@ INDI
+1 NAME Eliza E. /Pearson/Simpson
+1 SEX F
+1 BIRT
+2 DATE ABT 1842
+2 PLAC Indiana
+1 DEAT
+2 DATE 25 MAY 1918
+2 PLAC Monroe County, Indiana
+1 BURI
+2 PLAC Clover Hill Cemetery, Harrodsburg
+1 NOTE Married Preston Simpson on September 15, 1859.
+1 CONT Evidence: Memorial pages list William as her son. Her birth year is disputed.
+1 CONT Status: Reported on a memorial page
+1 CONT Source: Find a Grave memorial https://www.findagrave.com/memorial/86739541/eliza_e-simpson
+1 FAMS @F30@
+0 @I62@ INDI
+1 NAME John G. /McGlothlin/
+1 SEX M
+1 BIRT
+2 DATE 8 FEB 1843
+2 PLAC Monroe County, Indiana
+1 DEAT
+2 DATE 21 AUG 1925
+1 BURI
+2 PLAC Clover Hill Cemetery, Harrodsburg
+1 NOTE He and Lucinda married in 1863 and had at least twelve children. Records also spell the name McLaughlin.
+1 CONT Evidence: The 1909 report of Mary Nellie’s death calls her the daughter of John McLaughlin of Harrodsburg.
+1 CONT Status: Documented
+1 CONT Source: Find a Grave memorial https://www.findagrave.com/memorial/19313910/john_g-mcglothlin
+1 CONT Source: Find a Grave memorial https://www.findagrave.com/memorial/19315220/mary_nellie-simpson
+1 FAMC @F62@
+1 FAMS @F31@
+0 @I63@ INDI
+1 NAME Lucinda /Zike/McGlothlin
+1 SEX F
+1 BIRT
+2 DATE 18 JAN 1847
+2 PLAC Monroe County, Indiana
+1 DEAT
+2 DATE 16 FEB 1933
+1 BURI
+2 PLAC Clover Hill Cemetery, Harrodsburg
+1 NOTE Lived to 86. Her sister Martha also married a McGlothlin.
+1 CONT Evidence: Memorial pages list Mary Nellie as her daughter.
+1 CONT Status: Reported on a memorial page
+1 CONT Source: Find a Grave memorial https://www.findagrave.com/memorial/19302417/lucinda-mcglothlin
+1 FAMC @F63@
+1 FAMS @F31@
+0 @I96@ INDI
+1 NAME Christopher /Wilber/
+1 SEX M
+1 BIRT
+2 DATE ABT 1801
+1 DEAT
+2 DATE 1850
+1 NOTE Found. The 1850 census for Lawrence County, in southern Illinois, holds a household indexed under the spelling Willber: Christopher born about 1801, Lucinda born about 1801, and children Joseph about 
+1 CONC 1831, John 1836, Alexander 1838, Washington 1841, Isabel 1846 and Lucinda 1849. Three names and three birth years match your aunt’s tree at once, in one household, which is far stronger than a bare na
+1 CONC me match. He is gone by 1860.
+1 CONT Evidence: Your aunt named Christopher, Lucinda and their son Joseph. The census found all three together, which is independent confirmation rather than a repetition of her tree.
+1 CONT Status: Documented
+1 CONT Link to next generation: Probable — The 1850 Lawrence County household holds Christopher, Lucinda and a son Joseph of the right age together, and Joseph appears with Hannah in Greene County in 1860.
+1 CONT Source: 1850 census, Lawrence County, Illinois https://www.ancestry.com/search/collections/8054/
+1 FAMC @F96@
+1 FAMS @F48@
+0 @I97@ INDI
+1 NAME Lucinda /Wilber/
+1 SEX F
+1 BIRT
+2 DATE ABT 1801
+1 NOTE In the same 1850 household, born about 1801. She appears to have been widowed and remarried: the 1860 census for the same county has a Lucinda Miller living with Alexander, Isabel and Lucinda, the thr
+1 CONC ee youngest Willber children by name and age. Her maiden name is a separate question. Your aunt gives Ooley, but no Ooley household appears in that county in 1850, so the surname is unconfirmed.
+1 CONT Evidence: The 1850 household is solid. The Ooley surname is not.
+1 CONT Status: Documented
+1 CONT Link to next generation: Probable — Same household. Her maiden name, however, is unproven.
+1 CONT Source: 1850 census, Lawrence County, Illinois https://www.ancestry.com/search/collections/8054/
+1 FAMC @F97@
+1 FAMS @F48@
+0 @I98@ INDI
+1 NAME William /Johnson/
+1 SEX M
+1 BIRT
+2 DATE 1795
+1 DEAT
+2 DATE 1854
+1 NOTE Father of Hannah Johnson. His own parents are blank in your aunt’s tree.
+1 CONT Evidence: From your aunt’s tree only.
+1 CONT Status: From the family app, unchecked
+1 FAMS @F49@
+0 @I99@ INDI
+1 NAME Nancy /Breedlove/Johnson
+1 SEX F
+1 BIRT
+2 DATE 1795
+1 NOTE Mother of Hannah Johnson.
+1 CONT Evidence: From your aunt’s tree only.
+1 CONT Status: From the family app, unchecked
+1 FAMC @F99@
+1 FAMS @F49@
+0 @I100@ INDI
+1 NAME John Harmon /Stultz/
+1 SEX M
+1 BIRT
+2 DATE 1804
+1 DEAT
+2 DATE 1886
+1 NOTE Andrew named his first son Harmon after him.
+1 CONT Evidence: Andrew’s memorial names his parents as Ann and Harmon Stultz. Your aunt’s tree gives the fuller name and dates.
+1 CONT Status: Reported on a memorial page
+1 CONT Source: Find a Grave memorial https://www.findagrave.com/memorial/11072485/andrew_logan-stultz
+1 FAMC @F100@
+1 FAMS @F50@
+0 @I101@ INDI
+1 NAME Rosanna Ann /Fish/Stultz
+1 SEX F
+1 BIRT
+2 DATE 1819
+1 DEAT
+2 DATE 1886
+1 NOTE She and John Harmon died the same year.
+1 CONT Evidence: Andrew’s memorial names his mother as Ann. Your aunt’s tree gives the fuller name and dates.
+1 CONT Status: Reported on a memorial page
+1 CONT Source: Find a Grave memorial https://www.findagrave.com/memorial/11072485/andrew_logan-stultz
+1 FAMC @F101@
+1 FAMS @F50@
+0 @I102@ INDI
+1 NAME John Harrison /Ooley/
+1 SEX M
+1 BIRT
+2 DATE SEP 1817
+2 PLAC Green County, Kentucky
+1 DEAT
+2 DATE JUN 1900
+2 PLAC Indiana
+1 BURI
+2 PLAC Adel Cemetery, Owen County
+1 NOTE Moved from Kentucky to Owen County, Indiana, where he married Lucy Franklin on November 3, 1839. He married Elizabeth Hogan in January 1850.
+1 CONT Evidence: His memorial and Eliza’s name each other, and your aunt’s tree agrees. It cites the 1850 census.
+1 CONT Status: Reported on a memorial page
+1 CONT Source: Find a Grave memorial https://www.findagrave.com/memorial/11072400/john-harrison-ooley
+1 FAMC @F102@
+1 FAMS @F51@
+0 @I103@ INDI
+1 NAME Lucy M. /Franklin/Ooley
+1 SEX F
+1 BIRT
+2 DATE 1808
+1 DEAT
+2 DATE 1850
+1 NOTE Her last known child was born in 1848 and John had remarried by January 1850.
+1 CONT Evidence: Named as mother on Eliza’s memorial. Your aunt’s tree gives the dates.
+1 CONT Status: Reported on a memorial page
+1 CONT Source: Find a Grave memorial https://www.findagrave.com/memorial/11073261/eliza_drucilla-stultz
+1 FAMS @F51@
+0 @I104@ INDI
+1 NAME George Smiley /Duncan/
+1 SEX M
+1 BIRT
+2 DATE 1792
+1 DEAT
+2 DATE 1865
+1 NOTE His middle name carries his mother’s surname, a common way of keeping a family name in use.
+1 CONT Evidence: From your aunt’s tree only.
+1 CONT Status: From the family app, unchecked
+1 FAMC @F104@
+1 FAMS @F52@
+0 @I105@ INDI
+1 NAME Dorcus Eveline /Buster/Duncan
+1 SEX F
+1 BIRT
+2 DATE 1798
+1 DEAT
+2 DATE 1838
+1 NOTE She died at about 40.
+1 CONT Evidence: From your aunt’s tree only.
+1 CONT Status: From the family app, unchecked
+1 FAMC @F105@
+1 FAMS @F52@
+0 @I106@ INDI
+1 NAME Moses /Wright/
+1 SEX M
+1 BIRT
+2 DATE 1788
+1 DEAT
+2 DATE 17 SEP 1871
+1 NOTE Said to be the father of Frances Antonette Wright. Compiled records place him at Monticello in Wayne County, Kentucky, which is worth noting: Wayne County is already in this tree, because Benjamin Rob
+1 CONC erts married Mary Catherine Flinn there in 1857 and their daughter Sarah married Isaac Duncan. The two families were in the same small county. Your aunt’s tree carries a photograph of him, a bearded m
+1 CONC an, so an original is somewhere in the family.
+1 CONT Evidence: He is well attested as a son of Jesse Wright and Doshua Peyton. What is not attested anywhere is that Frances Antonette was his daughter. That link comes from your aunt’s tree alone and is t
+1 CONC he weak point of the Peyton claim.
+1 CONT Status: Person documented, link unproven
+1 CONT Link to next generation: Unresolved — He is well attested as a son of Jesse Wright and Doshua Peyton. That Frances Antonette was his daughter is attested nowhere.
+1 FAMC @F106@
+1 FAMS @F53@
+0 @I107@ INDI
+1 NAME Sarah C. /Nicholas/Wright
+1 SEX F
+1 BIRT
+2 DATE 1803
+1 DEAT
+2 DATE 1888
+1 NOTE Her surname is also written Nichols in the generation above.
+1 CONT Evidence: From your aunt’s tree only.
+1 CONT Status: From the family app, unchecked
+1 FAMC @F107@
+1 FAMS @F53@
+0 @I110@ INDI
+1 NAME Abraham /Flinn/
+1 SEX M
+1 BIRT
+2 DATE 1799
+1 DEAT
+2 DATE 1877
+1 NOTE Mary Catherine named her first son Abraham after him.
+1 CONT Evidence: Named on Mary Catherine’s memorial. Your aunt’s tree gives the dates.
+1 CONT Status: Reported on a memorial page
+1 CONT Source: Find a Grave memorial https://www.findagrave.com/memorial/59624382/mary_catherine-roberts
+1 FAMC @F110@
+1 FAMS @F55@
+0 @I111@ INDI
+1 NAME Mary Catherine /Pendley/Flinn
+1 SEX F
+1 BIRT
+2 DATE 1814
+1 DEAT
+2 DATE 1869
+1 NOTE Called Polly on her daughter’s memorial.
+1 CONT Evidence: Named on Mary Catherine’s memorial. Your aunt’s tree gives the dates.
+1 CONT Status: Reported on a memorial page
+1 CONT Source: Find a Grave memorial https://www.findagrave.com/memorial/59624382/mary_catherine-roberts
+1 FAMC @F111@
+1 FAMS @F55@
+0 @I112@ INDI
+1 NAME John M. /Reynolds/
+1 SEX M
+1 BIRT
+2 DATE 1812
+1 DEAT
+2 DATE 1857
+1 NOTE He died at about 45, when his son John David was fourteen.
+1 CONT Evidence: From your aunt’s tree only.
+1 CONT Status: From the family app, unchecked
+1 FAMC @F112@
+1 FAMS @F56@
+0 @I113@ INDI
+1 NAME Nancy Jane /Vest/Reynolds
+1 SEX F
+1 BIRT
+2 DATE 1825
+1 DEAT
+2 DATE 1910
+1 NOTE Widowed young, she outlived her husband by more than fifty years.
+1 CONT Evidence: From your aunt’s tree only.
+1 CONT Status: From the family app, unchecked
+1 FAMC @F113@
+1 FAMS @F56@
+0 @I114@ INDI
+1 NAME William Alexander /Christenberry/
+1 SEX M
+1 BIRT
+2 DATE 1815
+1 DEAT
+2 DATE 1899
+1 NOTE He married Roseanna in Indiana in 1837. The family reached Indiana by way of Roane County, Tennessee, where censuses in 1850 and 1860 record Christenberrys under the spellings Chrisenberry and Crusenb
+1 CONC erry.
+1 CONT Evidence: Roseanna’s gravestone is inscribed “w/o Wm A.”, which names him without naming her children’s father outright. Your aunt’s tree supplies the full name and dates, and they fit.
+1 CONT Status: Documented
+1 CONT Source: Find a Grave memorial https://www.findagrave.com/memorial/63796696/roseanna-chrisenberry
+1 FAMC @F114@
+1 FAMS @F57@
+0 @I115@ INDI
+1 NAME Roseanna /Hillenburg/Chrisenberry
+1 SEX F
+1 BIRT
+2 DATE 1815
+1 DEAT
+2 DATE 1880
+1 NOTE Her daughter Martha is buried in Hillenburg Cemetery, which carries the family name. Her stone reads “w/o Wm A.”
+1 CONT Evidence: Linked on Martha’s memorial, and the inscription names her husband.
+1 CONT Status: Reported on a memorial page
+1 CONT Source: Find a Grave memorial https://www.findagrave.com/memorial/63796696/roseanna-chrisenberry
+1 FAMC @F115@
+1 FAMS @F57@
+0 @I118@ INDI
+1 NAME William /Stewart/
+1 SEX M
+1 NOTE Father of Emimila.
+1 CONT Evidence: Named on Emimila’s memorial.
+1 CONT Status: Reported on a memorial page
+1 CONT Source: Find a Grave memorial https://www.findagrave.com/memorial/80232630/emimila-stillions
+1 FAMS @F59@
+0 @I119@ INDI
+1 NAME Catherine /Deckard/Stewart
+1 SEX F
+1 NOTE Mother of Emimila.
+1 CONT Evidence: Named on Emimila’s memorial.
+1 CONT Status: Reported on a memorial page
+1 CONT Source: Find a Grave memorial https://www.findagrave.com/memorial/80232630/emimila-stillions
+1 FAMS @F59@
+0 @I120@ INDI
+1 NAME Samuel /Simpson/
+1 SEX M
+1 BIRT
+2 DATE ABT 1784
+2 PLAC Tennessee
+1 NOTE His children were born from about 1826 to 1847.
+1 CONT Evidence: Listed as Preston’s father on his memorial.
+1 CONT Status: Reported on a memorial page
+1 CONT Source: Find a Grave memorial https://www.findagrave.com/memorial/43215320/preston_b-simpson
+1 FAMS @F60@
+0 @I121@ INDI
+1 NAME  /Nancy/Simpson
+1 SEX F
+1 BIRT
+2 DATE ABT 1808
+2 PLAC Kentucky
+1 NOTE About 24 years younger than Samuel. Her maiden name is unknown.
+1 CONT Evidence: Listed as Preston’s mother on his memorial.
+1 CONT Status: Reported on a memorial page
+1 CONT Source: Find a Grave memorial https://www.findagrave.com/memorial/43215320/preston_b-simpson
+1 FAMS @F60@
+0 @I124@ INDI
+1 NAME Joseph /McLaughlin/
+1 SEX M
+1 BIRT
+2 DATE 1821
+1 DEAT
+2 DATE 1862
+1 NOTE Known as Joe. He died at about 41.
+1 CONT Evidence: Linked on John’s memorial.
+1 CONT Status: Reported on a memorial page
+1 CONT Source: Find a Grave memorial https://www.findagrave.com/memorial/255104702/joseph-mclaughlin
+1 FAMS @F62@
+0 @I125@ INDI
+1 NAME Ruth /Johnson/McLaughlin
+1 SEX F
+1 BIRT
+2 DATE 1818
+1 DEAT
+2 DATE 1906
+1 NOTE Outlived Joseph by more than forty years.
+1 CONT Evidence: Linked on John’s memorial.
+1 CONT Status: Reported on a memorial page
+1 CONT Source: Find a Grave memorial https://www.findagrave.com/memorial/34790795/ruth-mclaughlin
+1 FAMS @F62@
+0 @I126@ INDI
+1 NAME Jacob /Zike/III
+1 SEX M
+1 BIRT
+2 DATE 1805
+1 DEAT
+2 DATE 1876
+1 NOTE The third Jacob in a row by his name, so two more generations may be traceable.
+1 CONT Evidence: Linked on Lucinda’s memorial.
+1 CONT Status: Reported on a memorial page
+1 CONT Source: Find a Grave memorial https://www.findagrave.com/memorial/19613861/jacob-zike
+1 FAMS @F63@
+0 @I127@ INDI
+1 NAME Mary Diana /Baugh/Zike
+1 SEX F
+1 BIRT
+2 DATE 1811
+1 DEAT
+2 DATE 1880
+1 NOTE Her known children were born from 1830 onward.
+1 CONT Evidence: Linked on Lucinda’s memorial.
+1 CONT Status: Reported on a memorial page
+1 CONT Source: Find a Grave memorial https://www.findagrave.com/memorial/19613908/mary_diana-zike
+1 FAMS @F63@
+0 @I192@ INDI
+1 NAME Owen /Wilber/
+1 SEX M
+1 BIRT
+2 DATE 1770
+1 DEAT
+2 DATE 1821
+1 NOTE The earliest Wilber in the tree.
+1 CONT Evidence: From your aunt’s tree only.
+1 CONT Status: From the family app, unchecked
+1 FAMS @F96@
+0 @I193@ INDI
+1 NAME Sarah /Pearce/Wilber
+1 SEX F
+1 BIRT
+2 DATE 1768
+1 NOTE Evidence: From your aunt’s tree only.
+1 CONT Status: From the family app, unchecked
+1 FAMS @F96@
+0 @I194@ INDI
+1 NAME John /Ooley/
+1 SEX M
+1 BIRT
+2 DATE 1756
+1 DEAT
+2 DATE 1833
+1 NOTE Father of Lucinda Ooley, and possibly kin to the other Ooley line in this tree.
+1 CONT Evidence: From your aunt’s tree only.
+1 CONT Status: From the family app, unchecked
+1 FAMS @F97@
+0 @I195@ INDI
+1 NAME Martha Jane /Carpenter/Ooley
+1 SEX F
+1 BIRT
+2 DATE 1765
+1 DEAT
+2 DATE 1836
+1 NOTE Evidence: From your aunt’s tree only.
+1 CONT Status: From the family app, unchecked
+1 FAMS @F97@
+0 @I198@ INDI
+1 NAME John Samuel /Breedlove/
+1 SEX M
+1 BIRT
+2 DATE 1761
+1 DEAT
+2 DATE 1827
+1 NOTE Evidence: From your aunt’s tree only.
+1 CONT Status: From the family app, unchecked
+1 FAMS @F99@
+0 @I199@ INDI
+1 NAME Elisabeth /Adams/Breedlove
+1 SEX F
+1 BIRT
+2 DATE 1776
+1 DEAT
+2 DATE 1841
+1 NOTE Evidence: From your aunt’s tree only.
+1 CONT Status: From the family app, unchecked
+1 FAMS @F99@
+0 @I200@ INDI
+1 NAME William /Stultz/
+1 SEX M
+1 BIRT
+2 DATE 1752
+1 NOTE Born before the Declaration of Independence, the earliest birth year in the tree.
+1 CONT Evidence: From your aunt’s tree only.
+1 CONT Status: From the family app, unchecked
+1 FAMS @F100@
+0 @I201@ INDI
+1 NAME Elizabeth /Steele/Stultz
+1 SEX F
+1 BIRT
+2 DATE 1761
+1 DEAT
+2 DATE 1857
+1 NOTE She lived to about 96.
+1 CONT Evidence: From your aunt’s tree only.
+1 CONT Status: From the family app, unchecked
+1 FAMS @F100@
+0 @I202@ INDI
+1 NAME Isaac /Fish/
+1 SEX M
+1 BIRT
+2 DATE 1785
+1 DEAT
+2 DATE 1856
+1 NOTE Evidence: From your aunt’s tree only.
+1 CONT Status: From the family app, unchecked
+1 FAMS @F101@
+0 @I203@ INDI
+1 NAME Elizabeth /Kale/Fish
+1 SEX F
+1 BIRT
+2 DATE 1785
+1 DEAT
+2 DATE 1871
+1 NOTE Evidence: From your aunt’s tree only.
+1 CONT Status: From the family app, unchecked
+1 FAMS @F101@
+0 @I204@ INDI
+1 NAME John Thomas /Ooley/
+1 SEX M
+1 BIRT
+2 DATE 1795
+1 DEAT
+2 DATE 1863
+1 NOTE His son was born in Green County, Kentucky, in 1817.
+1 CONT Evidence: Named on his son’s memorial. Your aunt’s tree gives the dates.
+1 CONT Status: Reported on a memorial page
+1 CONT Source: Find a Grave memorial https://www.findagrave.com/memorial/11072400/john-harrison-ooley
+1 FAMS @F102@
+0 @I205@ INDI
+1 NAME Elsie /Mann/Ooley
+1 SEX F
+1 BIRT
+2 DATE 1797
+1 DEAT
+2 DATE 1850
+1 NOTE Also recorded as Elsa or Alsa. A granddaughter, Alyca Jane, was called Elsie.
+1 CONT Evidence: Named on her son’s memorial. Your aunt’s tree gives the dates.
+1 CONT Status: Reported on a memorial page
+1 CONT Source: Find a Grave memorial https://www.findagrave.com/memorial/11072400/john-harrison-ooley
+1 FAMS @F102@
+0 @I208@ INDI
+1 NAME George L. /Duncan/Sr.
+1 SEX M
+1 BIRT
+2 DATE 1759
+1 DEAT
+2 DATE 1826
+1 NOTE Evidence: From your aunt’s tree only.
+1 CONT Status: From the family app, unchecked
+1 FAMS @F104@
+0 @I209@ INDI
+1 NAME Catherine /Smiley/Duncan
+1 SEX F
+1 BIRT
+2 DATE 1765
+1 DEAT
+2 DATE 1830
+1 NOTE Her surname became her grandson’s middle name.
+1 CONT Evidence: From your aunt’s tree only.
+1 CONT Status: From the family app, unchecked
+1 FAMS @F104@
+0 @I210@ INDI
+1 NAME David /Buster/
+1 SEX M
+1 BIRT
+2 DATE 1760
+1 DEAT
+2 DATE 1806
+1 NOTE Evidence: From your aunt’s tree only.
+1 CONT Status: From the family app, unchecked
+1 FAMS @F105@
+0 @I211@ INDI
+1 NAME Frances /Pierce/Buster
+1 SEX F
+1 BIRT
+2 DATE 1760
+1 DEAT
+2 DATE 1834
+1 NOTE Evidence: From your aunt’s tree only.
+1 CONT Status: From the family app, unchecked
+1 FAMS @F105@
+0 @I212@ INDI
+1 NAME Jesse John /Wright/
+1 SEX M
+1 BIRT
+2 DATE 1764
+1 DEAT
+2 DATE 1830
+1 NOTE Married Doshua Peyton on 7 April 1786. Their children included Moses, born 1788.
+1 CONT Evidence: Compiled records give the marriage and the children. His place in your own line depends entirely on the unproven Duncan link two generations below.
+1 CONT Status: Person documented, link unproven
+1 CONT Link to next generation: Probable — Moses is recorded as their son in compiled genealogies, consistently.
+1 FAMS @F106@
+0 @I213@ INDI
+1 NAME Doshua /Peyton/Wright
+1 SEX F
+1 BIRT
+2 DATE 12 MAY 1762
+1 DEAT
+2 DATE AFT 1830
+1 NOTE The door to the Peyton claim. Her parents are given as Philip Peyton and Winifred Bussell, and Winifred Bussell is independently recorded as the wife of the Philip Peyton who is a DAR patriot. That co
+1 CONC rroboration is what lifts this above a bare surname match. Handle the rest of her profile carefully: it gives her birthplace as Lincoln County, Kentucky in 1762, though that county was not created unt
+1 CONC il 1780, and one of its own sources says Culpeper, Virginia instead. It also dates her marriage to 1786 while listing a first child born in 1780. Her name appears as Doshua, Dasha and Dorha.
+1 CONT Evidence: Two independent sites name the same couple as her parents. The profile around that fact has been merged carelessly.
+1 CONT Status: Person documented, link unproven
+1 CONT Link to next generation: Probable — Same, and her own parentage is corroborated through Winifred Bussell.
+1 FAMC @F213@
+1 FAMS @F106@
+0 @I214@ INDI
+1 NAME Francis /Nichols/
+1 SEX M
+1 BIRT
+2 DATE 1767
+1 DEAT
+2 DATE 1846
+1 NOTE Evidence: From your aunt’s tree only.
+1 CONT Status: From the family app, unchecked
+1 FAMS @F107@
+0 @I215@ INDI
+1 NAME Rachael /Cooper/Nichols
+1 SEX F
+1 BIRT
+2 DATE 1768
+1 DEAT
+2 DATE 1855
+1 NOTE Evidence: From your aunt’s tree only.
+1 CONT Status: From the family app, unchecked
+1 FAMS @F107@
+0 @I220@ INDI
+1 NAME Hezekiah /Flynn/
+1 SEX M
+1 BIRT
+2 DATE 1762
+1 DEAT
+2 DATE 1809
+1 NOTE The spelling moves between Flinn and Flynn down the generations.
+1 CONT Evidence: From your aunt’s tree only.
+1 CONT Status: From the family app, unchecked
+1 FAMS @F110@
+0 @I221@ INDI
+1 NAME Elizabeth /Casada/Flynn
+1 SEX F
+1 BIRT
+2 DATE 1777
+1 DEAT
+2 DATE 1835
+1 NOTE Evidence: From your aunt’s tree only.
+1 CONT Status: From the family app, unchecked
+1 FAMS @F110@
+0 @I222@ INDI
+1 NAME John /Pendley/
+1 SEX M
+1 BIRT
+2 DATE 1787
+1 DEAT
+2 DATE 1833
+1 NOTE Evidence: From your aunt’s tree only.
+1 CONT Status: From the family app, unchecked
+1 FAMS @F111@
+0 @I223@ INDI
+1 NAME Rebecca Jane /Lane/Pendley
+1 SEX F
+1 BIRT
+2 DATE 1788
+1 DEAT
+2 DATE 1866
+1 NOTE Evidence: From your aunt’s tree only.
+1 CONT Status: From the family app, unchecked
+1 FAMS @F111@
+0 @I224@ INDI
+1 NAME Glover /Reynolds/
+1 SEX M
+1 BIRT
+2 DATE 1778
+1 NOTE The earliest Reynolds named in the tree.
+1 CONT Evidence: From your aunt’s tree only.
+1 CONT Status: From the family app, unchecked
+1 FAMS @F112@
+0 @I225@ INDI
+1 NAME Elizabeth /McKenzie/Reynolds
+1 SEX F
+1 BIRT
+2 DATE 1780
+1 DEAT
+2 DATE 1865
+1 NOTE Evidence: From your aunt’s tree only.
+1 CONT Status: From the family app, unchecked
+1 FAMS @F112@
+0 @I226@ INDI
+1 NAME Obadiah Lawrence /Vest/
+1 SEX M
+1 BIRT
+2 DATE 1787
+1 DEAT
+2 DATE 1863
+1 NOTE Evidence: From your aunt’s tree only.
+1 CONT Status: From the family app, unchecked
+1 FAMS @F113@
+0 @I227@ INDI
+1 NAME Rachel /McKnight/Vest
+1 SEX F
+1 BIRT
+2 DATE 1792
+1 DEAT
+2 DATE 1831
+1 NOTE She died at about 39.
+1 CONT Evidence: From your aunt’s tree only.
+1 CONT Status: From the family app, unchecked
+1 FAMS @F113@
+0 @I228@ INDI
+1 NAME Joshua Moses /Christenberry/
+1 SEX M
+1 BIRT
+2 DATE 1771
+1 DEAT
+2 DATE 1854
+1 NOTE Of Roane County, Tennessee. The 1850 and 1860 censuses there record his household under the spellings Chrisenberry and Crusenberry, which is how the surname drifted.
+1 CONT Evidence: From your aunt’s tree, with Tennessee censuses that fit but name no link to this family.
+1 CONT Status: From the family app, unchecked
+1 FAMS @F114@
+0 @I229@ INDI
+1 NAME Delilah /Henson/Christenberry
+1 SEX F
+1 BIRT
+2 DATE 1782
+2 PLAC North Carolina
+1 DEAT
+2 DATE ABT 1851
+1 NOTE The Henson surname is where your aunt’s tree turns toward English nobility. See the section on that claim below, which does not hold up.
+1 CONT Evidence: From your aunt’s tree and other compiled trees, which disagree about her death year. One Ancestry tree marks this link as supported by a DNA match, which would be worth asking her about.
+1 CONT Status: From the family app, unchecked
+1 FAMS @F114@
+0 @I230@ INDI
+1 NAME Johann Daniel /Hildenburg/
+1 SEX M
+1 BIRT
+2 DATE 1752
+1 DEAT
+2 DATE 1819
+1 NOTE The German spelling of the name that became Hillenburg, and then the name of a cemetery in Monroe County, Indiana.
+1 CONT Evidence: From your aunt’s tree only.
+1 CONT Status: From the family app, unchecked
+1 FAMS @F115@
+0 @I231@ INDI
+1 NAME Mary Barbara /Shrader/Hildenburg
+1 SEX F
+1 BIRT
+2 DATE 1767
+1 DEAT
+2 DATE 1855
+1 NOTE Evidence: From your aunt’s tree only.
+1 CONT Status: From the family app, unchecked
+1 FAMS @F115@
+0 @I426@ INDI
+1 NAME Philip /Peyton/
+1 SEX M
+1 BIRT
+2 DATE ABT 1720
+2 PLAC Amherst County, Virginia
+1 DEAT
+2 DATE 1787
+1 NOTE A Revolutionary patriot, recognised by the Daughters of the American Revolution as Patriot Ancestor A089993. Born in Amherst County, Virginia, son of Valentine Peyton. He married Winifred Bussell on 1
+1 CONC 5 September 1748 in Stafford County. Four further Peyton generations are recorded above him, back to a Thomas Peyton born about 1585, but that part is tradition rather than record and is set out in th
+1 CONC e Peyton section rather than here.
+1 CONT Evidence: The man and his patriot status are documented. His descent to you is not. The chain passes through Frances Antonette Wright and Isaac Duncan, and that joint has no record behind it. Isaac’s 
+1 CONC 1927 Indiana death certificate would settle it.
+1 CONT Status: Person documented, link unproven
+1 CONT Link to next generation: Probable — Doshua is given as his daughter, and her mother is named as Winifred Bussell, who is independently recorded as his wife. Two sides naming the same woman is what lif
+1 CONC ts this above a surname match.
+1 FAMS @F213@
+0 @I427@ INDI
+1 NAME Winifred /Bussell/Peyton
+1 SEX F
+1 BIRT
+2 DATE ABT 1729
+1 DEAT
+2 DATE 1787
+1 NOTE Wife of Philip Peyton, married 15 September 1748 in Stafford County, Virginia. She is the reason the link to Doshua is worth taking seriously: the compiled record of Doshua’s mother and the independen
+1 CONC t record of Philip Peyton’s wife are the same woman.
+1 CONT Evidence: Named on both sides of the join, which is better evidence than a surname alone. The descent below her is still unproven.
+1 CONT Status: Person documented, link unproven
+1 CONT Link to next generation: Probable — Named on both sides of the join.
+1 FAMS @F213@
+0 @F1@ FAM
+1 WIFE @I3@
+1 CHIL @I1@
+0 @F3@ FAM
+1 HUSB @I6@
+1 WIFE @I7@
+1 CHIL @I3@
+0 @F6@ FAM
+1 HUSB @I12@
+1 WIFE @I13@
+1 CHIL @I6@
+0 @F7@ FAM
+1 HUSB @I14@
+1 WIFE @I15@
+1 CHIL @I7@
+0 @F12@ FAM
+1 HUSB @I24@
+1 WIFE @I25@
+1 CHIL @I12@
+0 @F13@ FAM
+1 HUSB @I26@
+1 WIFE @I27@
+1 CHIL @I13@
+0 @F14@ FAM
+1 HUSB @I28@
+1 WIFE @I29@
+1 CHIL @I14@
+0 @F15@ FAM
+1 HUSB @I30@
+1 WIFE @I31@
+1 CHIL @I15@
+0 @F24@ FAM
+1 HUSB @I48@
+1 WIFE @I49@
+1 CHIL @I24@
+0 @F25@ FAM
+1 HUSB @I50@
+1 WIFE @I51@
+1 CHIL @I25@
+0 @F26@ FAM
+1 HUSB @I52@
+1 WIFE @I53@
+1 CHIL @I26@
+0 @F27@ FAM
+1 HUSB @I54@
+1 WIFE @I55@
+1 CHIL @I27@
+0 @F28@ FAM
+1 HUSB @I56@
+1 WIFE @I57@
+1 CHIL @I28@
+0 @F29@ FAM
+1 HUSB @I58@
+1 WIFE @I59@
+1 CHIL @I29@
+0 @F30@ FAM
+1 HUSB @I60@
+1 WIFE @I61@
+1 CHIL @I30@
+0 @F31@ FAM
+1 HUSB @I62@
+1 WIFE @I63@
+1 CHIL @I31@
+0 @F48@ FAM
+1 HUSB @I96@
+1 WIFE @I97@
+1 CHIL @I48@
+0 @F49@ FAM
+1 HUSB @I98@
+1 WIFE @I99@
+1 CHIL @I49@
+0 @F50@ FAM
+1 HUSB @I100@
+1 WIFE @I101@
+1 CHIL @I50@
+0 @F51@ FAM
+1 HUSB @I102@
+1 WIFE @I103@
+1 CHIL @I51@
+0 @F52@ FAM
+1 HUSB @I104@
+1 WIFE @I105@
+1 CHIL @I52@
+0 @F53@ FAM
+1 HUSB @I106@
+1 WIFE @I107@
+1 CHIL @I53@
+0 @F55@ FAM
+1 HUSB @I110@
+1 WIFE @I111@
+1 CHIL @I55@
+0 @F56@ FAM
+1 HUSB @I112@
+1 WIFE @I113@
+1 CHIL @I56@
+0 @F57@ FAM
+1 HUSB @I114@
+1 WIFE @I115@
+1 CHIL @I57@
+0 @F59@ FAM
+1 HUSB @I118@
+1 WIFE @I119@
+1 CHIL @I59@
+0 @F60@ FAM
+1 HUSB @I120@
+1 WIFE @I121@
+1 CHIL @I60@
+0 @F62@ FAM
+1 HUSB @I124@
+1 WIFE @I125@
+1 CHIL @I62@
+0 @F63@ FAM
+1 HUSB @I126@
+1 WIFE @I127@
+1 CHIL @I63@
+0 @F96@ FAM
+1 HUSB @I192@
+1 WIFE @I193@
+1 CHIL @I96@
+0 @F97@ FAM
+1 HUSB @I194@
+1 WIFE @I195@
+1 CHIL @I97@
+0 @F99@ FAM
+1 HUSB @I198@
+1 WIFE @I199@
+1 CHIL @I99@
+0 @F100@ FAM
+1 HUSB @I200@
+1 WIFE @I201@
+1 CHIL @I100@
+0 @F101@ FAM
+1 HUSB @I202@
+1 WIFE @I203@
+1 CHIL @I101@
+0 @F102@ FAM
+1 HUSB @I204@
+1 WIFE @I205@
+1 CHIL @I102@
+0 @F104@ FAM
+1 HUSB @I208@
+1 WIFE @I209@
+1 CHIL @I104@
+0 @F105@ FAM
+1 HUSB @I210@
+1 WIFE @I211@
+1 CHIL @I105@
+0 @F106@ FAM
+1 HUSB @I212@
+1 WIFE @I213@
+1 CHIL @I106@
+0 @F107@ FAM
+1 HUSB @I214@
+1 WIFE @I215@
+1 CHIL @I107@
+0 @F110@ FAM
+1 HUSB @I220@
+1 WIFE @I221@
+1 CHIL @I110@
+0 @F111@ FAM
+1 HUSB @I222@
+1 WIFE @I223@
+1 CHIL @I111@
+0 @F112@ FAM
+1 HUSB @I224@
+1 WIFE @I225@
+1 CHIL @I112@
+0 @F113@ FAM
+1 HUSB @I226@
+1 WIFE @I227@
+1 CHIL @I113@
+0 @F114@ FAM
+1 HUSB @I228@
+1 WIFE @I229@
+1 CHIL @I114@
+0 @F115@ FAM
+1 HUSB @I230@
+1 WIFE @I231@
+1 CHIL @I115@
+0 @F213@ FAM
+1 HUSB @I426@
+1 WIFE @I427@
+1 CHIL @I213@
+0 TRLR
