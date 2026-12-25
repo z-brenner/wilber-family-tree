@@ -143,11 +143,11 @@ dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;margin:14p
 <h2>Every life on one scale</h2>
 <p class="lede">Eighty-eight ancestors with dates, each a bar from birth to death, ordered by when they were born. The shape of the family is easier to read here than on the fan: two Virginia lives out on their own, both of them the unproven Peytons, then a steady thickening as the family settles into southern Indiana and stays there.</p>
 <p class="swipe">Drag the chart sideways to read it.</p>
-<div class="wrap"><svg id="lsvg" role="img" aria-label="Lifespans of 99 ancestors from 1720 to 2019"></svg></div>
+<div class="wrap"><svg id="lsvg" role="img" aria-label="Lifespans of 88 ancestors from 1720 to 2019"></svg></div>
 <ul class="lkey"><li><span style="background:#4e99a2"></span>Wilber</li><li><span style="background:#c0762a"></span>Duncan</li><li><span style="background:#9c9484"></span>Reynolds</li><li><span style="background:#5f8a59"></span>Simpson</li></ul>
 <p class="note">Paler bars are the ones your aunt&rsquo;s tree supplies and no record has confirmed. Outlined bars are the Peytons, real people whose link to you is still unproven. Click any bar to open that person.</p>
 </div></section>
-<section class="band" id="timeline"><div class="in"><h2>Two hundred years in one place</h2><p style="margin-top:12px">This side of the family was already in the limestone counties of southern Indiana by then.</p><ol id="tl"></ol></div></section>
+<section class="band" id="timeline"><div class="in"><h2>Virginia to Kentucky to Indiana</h2><p style="margin-top:12px">The earliest dated event here is a Virginia birth about 1720. The line moves through Kentucky, and by the 1837 Christenberry marriage it is in Indiana, where the records have kept it ever since.</p><ol id="tl"></ol></div></section>
 
 <style>
 #places{background:var(--card)}
@@ -722,7 +722,7 @@ let fsel='all';
 const find=()=>{const q=$('q').value.trim().toLowerCase();
  const r=all.filter(n=>(fsel==='all'||fsel.includes(P[n].gr))&&(P[n].n+' '+P[n].l+' '+[P[n].bp,P[n].dp,P[n].bu].join(' ')).toLowerCase().includes(q));
  $('list').innerHTML=r.map(line).join('')||'<li>No one matches that yet.</li>';
- $('cnt').textContent=r.length===all.length?`All ${r.length} people, the three living among them`:`${r.length} of ${all.length} people`};
+ $('cnt').textContent=r.length===all.length?`All ${r.length} people, your mother among them`:`${r.length} of ${all.length} people`};
 $('filt').addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(!b)return;
  fsel=b.dataset.f;[...$('filt').children].forEach(x=>x.classList.toggle('on',x===b));find()});
 $('q').addEventListener('input',find);find();
